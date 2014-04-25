@@ -1,4 +1,4 @@
-Go Play! aims to provide a set of web application components.  A list of those components, along with notes on how those components will be provided or implemented, follows:
+Revel aims to provide a set of web application components.  A list of those components, along with notes on how those components will be provided or implemented, follows:
 
 * Routing
  * A custom regex matcher. 
