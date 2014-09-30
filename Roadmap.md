@@ -4,7 +4,7 @@ In order to reach v1.0 of Revel we must organize and prioritize the targeted fea
 
 **DISCLAIMER** This is a rough draft. Expect it to change a bit before it settles down.
 
-## v0.11
+## v0.11 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.11+is%3Aopen+-label%3Asupport)
 
 ### Focus: General Enhancements
 So far we've been operating in maintenance mode by fixing bugs and adding progressive enhancements. The focus has been on responding to community feedback and needs while trying to gradually address larger topics (e.g. user authentication, ACL, RBAC, etc).
@@ -12,7 +12,7 @@ So far we've been operating in maintenance mode by fixing bugs and adding progre
 - [ ] General enhancements to the automated test suite, build time issues
 
 
-## v0.12
+## v0.12 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.12+is%3Aopen+-label%3Asupport)
 
 ### Focus: Improve Internal Organization
 The majority of our effort here is increasing the modularity of the code within Revel so that further development can be done more productively while keeping documentation up to date. 
@@ -29,7 +29,7 @@ The majority of our effort here is increasing the modularity of the code within 
 - [ ] Replace concept of interceptors with controller methods and controller hierarchy
 - [ ] Consider refactor of `app.conf` and `routes` with YAML
 
-## v0.13
+## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
 
 ### Focus: Template Engine, Asset Pipeline, View Models
 We need to add support for additional content markups (e.g. HAML, Mustache, etc) and refactor the way we represent the generated views. While we're at it, we should add support for asset pre-processing like SCSS and CoffeeScript.
@@ -38,7 +38,7 @@ We need to add support for additional content markups (e.g. HAML, Mustache, etc)
 - [ ] Implement a convention for controllers to have a view model which can be populated
 - [ ] Integrate all template related issues
 
-## v0.14
+## v0.14 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.14+is%3Aopen+-label%3Asupport)
 
 ### Focus: Add Models, ORM, User Auth and API's
 One critical piece of functionality that Revel is missing is the ability to quickly support user management. In order to do this, we need to decide on an official model and ORM implementation. While we're dealing with models, we should add model/controller generation for API's in the `revel` command.
