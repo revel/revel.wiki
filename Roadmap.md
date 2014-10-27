@@ -27,7 +27,6 @@ The majority of our effort here is increasing the modularity of the code within 
 - [ ] Improve Revel's logger
 - [ ] Improve Filter API
 - [ ] Replace concept of interceptors with controller methods and controller hierarchy
-- [ ] Consider refactor of `app.conf` and `routes` with YAML
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
 
@@ -46,3 +45,14 @@ One critical piece of functionality that Revel is missing is the ability to quic
 - [ ] Add `models` folder to `revel/revel/skeleton`
 - [ ] Choose official Revel ORM (e.g. [STORM](https://github.com/brendensoares/storm))
 - [ ] Add model/controller generation
+
+## v0.15 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.15+is%3Aopen+-label%3Asupport)
+
+### Focus: Improve Modularity
+It's important that we provide various ways for app config, routes, etc to be accessed by the app. The goal here is to abstract the interface for loading such data using various methods.
+
+- [ ] `app.conf` parsing abstraction
+- [ ] `routes` parsing abstraction
+- [ ] YAML `app.conf`
+- [ ] YAML `routes`
+- [ ] Various router improvements
