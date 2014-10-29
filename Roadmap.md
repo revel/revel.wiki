@@ -18,8 +18,8 @@ So far we've been operating in maintenance mode by fixing bugs and adding progre
 The majority of our effort here is increasing the modularity of the code within Revel so that further development can be done more productively while keeping documentation up to date. 
 
 - [ ] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #714
-- [ ] Move `revel/revel/modules` to the `revel/modules` repo #785
-- [ ] Move `revel/revel/samples` to the `revel/samples` repo #784
+- [x] Move `revel/revel/modules` to the `revel/modules` repo #785
+- [x] Move `revel/revel/samples` to the `revel/samples` repo #784
 - [ ] Create sub-packages: #614
  - [ ] `TestSuite` #737
  - [ ] `Binder`
