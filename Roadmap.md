@@ -17,16 +17,67 @@ So far we've been operating in maintenance mode by fixing bugs and adding progre
 ### Focus: Improve Internal Organization
 The majority of our effort here is increasing the modularity of the code within Revel so that further development can be done more productively while keeping documentation up to date. 
 
-- [ ] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time.
-- [ ] Create separate packages where possible:
- - [ ] `TestSuite`
-- [ ] Move `revel/revel/modules` to the `revel/modules` repo
-- [ ] Move `revel/revel/samples` to the `revel/samples` repo
- - This will likely break the Travis CI tests and may need some additional work to get it working again
+- [ ] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #714
+- [ ] Move `revel/revel/modules` to the `revel/modules` repo #785
+- [ ] Move `revel/revel/samples` to the `revel/samples` repo #784
+- [ ] Create sub-packages: #614
+ - [ ] `TestSuite` #737
+ - [ ] `Binder`
+ - [ ] `Router`
+ - [ ] `Server`
+ - [ ] `Validation`
+ - [ ] `Watcher`
+ - [ ] `Session`
+ - [ ] `Controller`
+ - [ ] `Filter`
 - [ ] Update the Revel Manual to reflect current features
-- [ ] Improve Revel's logger
-- [ ] Improve Filter API
-- [ ] Replace concept of interceptors with controller methods and controller hierarchy
+- [ ] Improve Revel's logger #316 #554 #557 #676
+- [ ] Improve Filter API #353 #600
+- [ ] Improve session handling #741 #743
+- [ ] Add basic `revel debug` support #294
+- [ ] Replace concept of interceptors with controller methods and controller hierarchy #420
+- [ ] Misc:
+ - [ ] Slashes should be normalized in paths #260
+ - [ ] Remove Out variable in Response struct and embed http.ResponseWriter #186
+ - [ ] cmd:
+  - [ ] Create new application in current directory #348
+  - [ ] Feature: `revel run` default to current detected package #389
+  - [ ] Feature: revel command terminal color support #407
+  - [ ] track current Revel version #418
+ - [ ] Uncommented functions #419
+ - [ ] Fully qualified controller naming #445
+ - [ ] Add IPv6 address support for jobs module access control #481
+ - [ ] Overwrite generated app files instead of deleting directory #551
+ - [ ] Remove 30 second sleeps from CI #613
+  - [ ] Support for zero downtime upgrades #261
+  - [ ] Feature/graceful shutdown #772
+ - [ ] ValidationResult for struct's #628
+ - [ ] Feature/expose revel http handler #648
+  - [ ] Expose http.Handler #553
+  - [ ] Remove HTTPS from Revel #549
+ - [ ] Symbolic Walker #673
+ - [ ] Routes does not respect extensions #659
+ - [ ] Websockets on Internet Explorer 11 #682
+ - [ ] Wrapping ResponseWriter to access StatusCode #704
+ - [ ] Rename `public` folder #710
+ - [ ] Add default http.Status code for render methods. #728
+ - [ ] revel package doesn't read from go env #742
+ - [ ] Binder: Multipart io.Reader parameters needs to be closed. #756
+ - [ ] Should the validation " Range" func validate the float data type #760
+ - [ ] Filesystem Cache #762
+ - [ ] log path error After revel build? #763
+ - [ ] add domain for cookie #770
+ - [ ] Add bower support to skeleton app #727
+ - [ ] Missing error checks #713
+- [ ] Misc Support:
+ - [ ] [DIGEST] Config #677
+- [ ] Community Goals:
+ - [ ] Revel Code Styleguide #752
+ - [ ] Revel Speed Run #748
+ - [ ] Issue labels #545
+   - [ ] Sync up labels/milestones in other repos #721
+ - [ ] Revel screencasts #617
+ - [ ] Security Review #627
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
 
