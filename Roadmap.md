@@ -30,7 +30,7 @@ The majority of our effort here is increasing the modularity of the code within 
  - [ ] `Session`
  - [ ] `Controller`
  - [ ] `Filter`
-- [ ] Update the Revel Manual to reflect current features
+- [ ] Update the Revel Manual to reflect current features revel/revel.github.io/32 revel/revel.github.io/39
 - [ ] Improve Revel's logger #316 #554 #557 #676
 - [ ] Improve Filter API #353 #600
 - [ ] Improve session handling #741 #743
