@@ -9,7 +9,7 @@ In order to reach v1.0 of Revel we must organize and prioritize the targeted fea
 ### Focus: General Enhancements
 So far we've been operating in maintenance mode by fixing bugs and adding progressive enhancements. The focus has been on responding to community feedback and needs while trying to gradually address larger topics (e.g. user authentication, ACL, RBAC, etc).
 
-- [ ] General enhancements to the automated test suite, build time issues
+- [x] General enhancements to the automated test suite, build time issues
 
 
 ## v0.12 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.12+is%3Aopen+-label%3Asupport)
@@ -17,7 +17,7 @@ So far we've been operating in maintenance mode by fixing bugs and adding progre
 ### Focus: Improve Internal Organization
 The majority of our effort here is increasing the modularity of the code within Revel so that further development can be done more productively while keeping documentation up to date. 
 
-- [ ] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #714
+- [x] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #714
 - [x] Move `revel/revel/modules` to the `revel/modules` repo #785
 - [x] Move `revel/revel/samples` to the `revel/samples` repo #784
 - [ ] Create sub-packages: #614
