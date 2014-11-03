@@ -36,25 +36,25 @@ The majority of our effort here is increasing the modularity of the code within 
 - [ ] Improve session handling #741 #743
 - [ ] Add basic `revel debug` support #294
 - [ ] Replace concept of interceptors with controller methods and controller hierarchy #420
+- [ ] Revel cmd:
+ - [ ] Create new application in current directory #348
+ - [ ] Feature: `revel run` default to current detected package #389
+ - [ ] Feature: revel command terminal color support #407
+ - [ ] track current Revel version #418
+- [ ] Remove 30 second sleeps from CI #613
+ - [ ] Support for zero downtime upgrades #261
+ - [ ] Feature/graceful shutdown #772
+- [ ] Feature/expose revel http handler #648
+ - [ ] Expose http.Handler #553
+ - [ ] Remove HTTPS from Revel #549
 - [ ] Misc:
  - [ ] Slashes should be normalized in paths #260
  - [ ] Remove Out variable in Response struct and embed http.ResponseWriter #186
- - [ ] cmd:
-  - [ ] Create new application in current directory #348
-  - [ ] Feature: `revel run` default to current detected package #389
-  - [ ] Feature: revel command terminal color support #407
-  - [ ] track current Revel version #418
  - [ ] Uncommented functions #419
  - [ ] Fully qualified controller naming #445
  - [ ] Add IPv6 address support for jobs module access control #481
  - [ ] Overwrite generated app files instead of deleting directory #551
- - [ ] Remove 30 second sleeps from CI #613
-  - [ ] Support for zero downtime upgrades #261
-  - [ ] Feature/graceful shutdown #772
  - [ ] ValidationResult for struct's #628
- - [ ] Feature/expose revel http handler #648
-  - [ ] Expose http.Handler #553
-  - [ ] Remove HTTPS from Revel #549
  - [ ] Symbolic Walker #673
  - [ ] Routes does not respect extensions #659
  - [ ] Websockets on Internet Explorer 11 #682
