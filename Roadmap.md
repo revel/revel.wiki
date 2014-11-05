@@ -40,7 +40,7 @@ The majority of our effort here is increasing the modularity of the code within 
  - [ ] Feature: revel command terminal color support #[407](https://github.com/revel/revel/issues/407)
  - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
  - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
- - [ ] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
+ - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
  - [ ] Add basic `revel debug` support #[294](https://github.com/revel/revel/issues/294)
 - [ ] Misc:
  - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
