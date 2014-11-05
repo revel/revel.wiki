@@ -43,6 +43,7 @@ The majority of our effort here is increasing the modularity of the code within 
  - [ ] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
  - [ ] Add basic `revel debug` support #[294](https://github.com/revel/revel/issues/294)
 - [ ] Misc:
+ - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
  - [ ] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260)
  - [ ] Remove Out variable in Response struct and embed http.ResponseWriter #[186](https://github.com/revel/revel/issues/186)
  - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
