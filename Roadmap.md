@@ -21,7 +21,7 @@ The majority of our effort here is increasing the modularity of the code within 
 - [x] Move `revel/revel/modules` to the `revel/modules` repo #[785](https://github.com/revel/revel/issues/785)
 - [x] Move `revel/revel/samples` to the `revel/samples` repo #[784](https://github.com/revel/revel/issues/784)
 - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614)
- - [ ] `TestSuite` #[737](https://github.com/revel/revel/issues/737)
+ - [x] `TestSuite` #[737](https://github.com/revel/revel/issues/737)
  - [ ] `Binder`
  - [ ] `Router`
  - [ ] `Server`
