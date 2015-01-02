@@ -21,78 +21,79 @@ The majority of our effort here is increasing the modularity of the code within 
 - [x] Move `revel/revel/modules` to the `revel/modules` repo #[785](https://github.com/revel/revel/issues/785)
 - [x] Move `revel/revel/samples` to the `revel/samples` repo #[784](https://github.com/revel/revel/issues/784)
 - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614)
- - [x] `TestSuite` #[737](https://github.com/revel/revel/issues/737)
- - [ ] `Binder`
- - [ ] `Router`
- - [ ] `Server`
- - [ ] `Validation`
- - [ ] `Watcher`
- - [ ] `Session`
- - [ ] `Controller`
- - [ ] `Filter`
-- [ ] Improve Revel's logger #[316](https://github.com/revel/revel/issues/316) #[554](https://github.com/revel/revel/issues/554) #[557](https://github.com/revel/revel/issues/557) #[676](https://github.com/revel/revel/issues/676)
+  - [x] `TestSuite` #[737](https://github.com/revel/revel/issues/737)
+  - [ ] `Binder`
+  - [ ] `Router`
+  - [ ] `Server`
+  - [ ] `Validation`
+  - [ ] `Watcher`
+  - [ ] `Session`
+  - [ ] `Controller`
+  - [ ] `Filter`
 - [ ] Improve Filter API #[353](https://github.com/revel/revel/issues/353) #[600](https://github.com/revel/revel/issues/600)
-- [ ] Improve session handling #[741](https://github.com/revel/revel/issues/741) #[743](https://github.com/revel/revel/issues/743)
 - [ ] Replace concept of interceptors with controller methods and controller hierarchy #[420](https://github.com/revel/revel/issues/420)
 - [ ] Revel cmd:
- - [ ] Create new application in current directory #[348](https://github.com/revel/revel/issues/348)
- - [ ] Feature: `revel run` default to current detected package #[389](https://github.com/revel/revel/issues/389)
- - [ ] Feature: revel command terminal color support #[407](https://github.com/revel/revel/issues/407)
- - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
- - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
- - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
- - [ ] Add basic `revel debug` support #[294](https://github.com/revel/revel/issues/294)
+  - [ ] Create new application in current directory #[348](https://github.com/revel/revel/issues/348)
+  - [ ] Feature: `revel run` default to current detected package #[389](https://github.com/revel/revel/issues/389)
+  - [ ] Feature: revel command terminal color support #[407](https://github.com/revel/revel/issues/407)
+  - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
+  - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
+  - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
+  - [ ] Add basic `revel debug` support #[294](https://github.com/revel/revel/issues/294)
 - [ ] Misc:
- - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
- - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
- - [ ] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260)
- - [ ] Remove Out variable in Response struct and embed http.ResponseWriter #[186](https://github.com/revel/revel/issues/186)
- - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
- - [ ] Fully qualified controller naming #[445](https://github.com/revel/revel/issues/445)
- - [ ] Add IPv6 address support for jobs module access control #[481](https://github.com/revel/revel/issues/481)
- - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
- - [ ] ValidationResult for struct's #[628](https://github.com/revel/revel/issues/628)
- - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
- - [ ] Routes does not respect extensions #[659](https://github.com/revel/revel/issues/659)
- - [ ] Websockets on Internet Explorer 11 #[682](https://github.com/revel/revel/issues/682)
- - [ ] Wrapping ResponseWriter to access StatusCode #[704](https://github.com/revel/revel/issues/704)
- - [ ] Rename `public` folder #[710](https://github.com/revel/revel/issues/710)
- - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
- - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
- - [ ] Should the validation " Range" func validate the float data type #[760](https://github.com/revel/revel/issues/760)
- - [ ] Filesystem Cache #[762](https://github.com/revel/revel/issues/762)
- - [ ] add domain for cookie #[770](https://github.com/revel/revel/issues/770)
- - [ ] Add bower support to skeleton app #[727](https://github.com/revel/revel/issues/727)
- - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
-- [ ] Misc Support:
- - [ ] [DIGEST] Config #[677](https://github.com/revel/revel/issues/677)
+  - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
+  - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
+  - [ ] Remove Out variable in Response struct and embed http.ResponseWriter #[186](https://github.com/revel/revel/issues/186)
+  - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
+  - [ ] Fully qualified controller naming #[445](https://github.com/revel/revel/issues/445)
+  - [ ] Add IPv6 address support for jobs module access control #[481](https://github.com/revel/revel/issues/481)
+  - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
+  - [ ] ValidationResult for struct's #[628](https://github.com/revel/revel/issues/628)
+  - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
+  - [ ] Routes does not respect extensions #[659](https://github.com/revel/revel/issues/659)
+  - [ ] Websockets on Internet Explorer 11 #[682](https://github.com/revel/revel/issues/682)
+  - [ ] Wrapping ResponseWriter to access StatusCode #[704](https://github.com/revel/revel/issues/704)
+  - [ ] Rename `public` folder #[710](https://github.com/revel/revel/issues/710)
+  - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
+  - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
+  - [ ] Should the validation " Range" func validate the float data type #[760](https://github.com/revel/revel/issues/760)
+  - [ ] add domain for cookie #[770](https://github.com/revel/revel/issues/770)
+  - [ ] Add bower support to skeleton app #[727](https://github.com/revel/revel/issues/727)
+  - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
 - [ ] Community Goals:
- - [ ] Revel Code Styleguide #[752](https://github.com/revel/revel/issues/752)
- - [ ] Revel Speed Run #[748](https://github.com/revel/revel/issues/748)
- - [ ] Issue labels #[545](https://github.com/revel/revel/issues/545)
-   - [ ] Sync up labels/milestones in other repos #[721](https://github.com/revel/revel/issues/721)
- - [ ] Revel screencasts #[617](https://github.com/revel/revel/issues/617)
- - [ ] Security Review #[627](https://github.com/revel/revel/issues/627)
- - [ ] Update the Revel Manual to reflect current features
+  - [ ] Revel Code Styleguide #[752](https://github.com/revel/revel/issues/752)
+  - [ ] Revel Speed Run #[748](https://github.com/revel/revel/issues/748)
+  - [ ] Issue labels #[545](https://github.com/revel/revel/issues/545)
+    - [ ] Sync up labels/milestones in other repos #[721](https://github.com/revel/revel/issues/721)
+  - [ ] Revel screencasts #[617](https://github.com/revel/revel/issues/617)
+  - [ ] Security Review #[627](https://github.com/revel/revel/issues/627)
+  - [ ] Update the Revel Manual to reflect current features
     - [ ] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
     - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
-    - [ ] #[791](https://github.com/revel/revel/issues/791)
+    - [x] Docs are obsolete, inaccessible TestRequest.testSuite #[791](https://github.com/revel/revel/issues/791)
 
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
 
-### Focus: Template Engine, Asset Pipeline, View Models
+### Focus: Template Engine, Asset Pipeline, View Models, Cross-Platform Support
 We need to add support for additional content markups (e.g. HAML, Mustache, etc) and refactor the way we represent the generated views. While we're at it, we should add support for asset pre-processing like SCSS and CoffeeScript.
 
-- [ ] Implement a pluggable template engine
-- [ ] Implement a convention for controllers to have a view model which can be populated
-- [ ] Integrate all template related issues
-- [ ] Remove 30 second sleeps from CI #[613](https://github.com/revel/revel/issues/613)
- - [ ] Support for zero downtime upgrades #[261](https://github.com/revel/revel/issues/261)
- - [ ] Feature/graceful shutdown #[772](https://github.com/revel/revel/issues/772)
-- [ ] Feature/expose revel http handler #[648](https://github.com/revel/revel/issues/648)
- - [ ] Expose http.Handler #[553](https://github.com/revel/revel/issues/553)
- - [ ] Remove HTTPS from Revel #[549](https://github.com/revel/revel/issues/549)
+Further, Windows support has been poor and, due to other more important issues, has been neglected. We need to resolve Windows related build issues.
+
+  - [ ] Implement a pluggable template engine
+  - [ ] Implement a convention for controllers to have a view model which can be populated
+  - [ ] Integrate all template related issues
+  - [ ] Remove 30 second sleeps from CI #[613](https://github.com/revel/revel/issues/613)
+    - [ ] Support for zero downtime upgrades #[261](https://github.com/revel/revel/issues/261)
+    - [ ] Feature/graceful shutdown #[772](https://github.com/revel/revel/issues/772)
+  - [ ] Feature/expose revel http handler #[648](https://github.com/revel/revel/issues/648)
+    - [ ] Expose http.Handler #[553](https://github.com/revel/revel/issues/553)
+    - [ ] Remove HTTPS from Revel #[549](https://github.com/revel/revel/issues/549)
+  - [ ] Add i18n templates #[746](https://github.com/revel/revel/issues/746)
+  - Cross-Platform Support
+    - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
+    - [ ] Expose harness to allow control of hot reload #[758](https://github.com/revel/revel/issues/758)
+    - [ ] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260) #[270](https://github.com/revel/revel/issues/270) #[505](https://github.com/revel/revel/issues/505)
 
 ## v0.14 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.14+is%3Aopen+-label%3Asupport)
 
@@ -105,11 +106,21 @@ One critical piece of functionality that Revel is missing is the ability to quic
 
 ## v0.15 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.15+is%3Aopen+-label%3Asupport)
 
-### Focus: Improve Modularity
+### Focus: Abstraction
 It's important that we provide various ways for app config, routes, etc to be accessed by the app. The goal here is to abstract the interface for loading such data using various methods.
 
-- [ ] `app.conf` parsing abstraction
-- [ ] `routes` parsing abstraction
-- [ ] YAML `app.conf`
-- [ ] YAML `routes`
-- [ ] Various router improvements
+- Abstraction Interfaces
+  - `app.conf`
+    - [ ] parsing abstraction
+    - [ ] YAML `app.conf` #[715](https://github.com/revel/revel/issues/715)
+    - [ ] `app.conf` into environment-based paths #[391](https://github.com/revel/revel/issues/391)
+  - router
+    - [ ] parsing abstraction
+    - [ ] YAML `routes` #[619](https://github.com/revel/revel/issues/619)
+    - [ ] Named routes #[547](https://github.com/revel/revel/issues/547)
+  - session
+    - [ ] Improve session handling #[741](https://github.com/revel/revel/issues/741) #[743](https://github.com/revel/revel/issues/743)
+  - logger
+    - [ ] Improve Revel's logger #[316](https://github.com/revel/revel/issues/316) #[554](https://github.com/revel/revel/issues/554) #[557](https://github.com/revel/revel/issues/557) #[676](https://github.com/revel/revel/issues/676)
+  - cache
+    - [ ] Filesystem Cache #[762](https://github.com/revel/revel/issues/762)
