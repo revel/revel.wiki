@@ -71,6 +71,8 @@ The majority of our effort here is increasing the modularity of the code within 
     - [ ] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
     - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
     - [x] Docs are obsolete, inaccessible TestRequest.testSuite #[791](https://github.com/revel/revel/issues/791)
+    - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
+    - [ ] Some questions about revel & go docs #[793](https://github.com/revel/revel/issues/793)
 
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
