@@ -1,3 +1,4 @@
+- https://leanote.com/ - Leanote
 - http://mods.io - Minecraft Mods
 - https://outspokenlanguage.com - Mandarin Chinese Learning Program
 - https://commands.com - User-driven Collection of Useful Commands
