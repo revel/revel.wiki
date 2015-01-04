@@ -1,10 +1,7 @@
 ## Active Contributors
-- Brenden (brendensoares)
+- Brenden (brendensoares) [BDFL?]
   - Timezone: PST / GMT-8
   - Location: NV, USA
-- Peter (pedromorgan)
-  - Timezone: GMT
-  - Location: Wales, GBR
 - Justin (pushrax)
   - Timezone: EST / GMT-5
   - Location: NY, USA
@@ -14,7 +11,9 @@
 - Lander (landaire)
   - Timezone: PST / GMT-8
   - Location: WA, USA
-
+- Pete (pedromorgan)
+  - Timezone: GMT + 0
+  - Location: Wales, UK
 
 ## Active Community Members
 - Alex (anonx)
