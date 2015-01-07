@@ -79,7 +79,7 @@ Further, Windows support has been poor and, due to other more important issues, 
 
 - `revel/revel`:
   - [ ] Implement a pluggable template engine
-  - [ ] Implement a convention for controllers to have a view model which can be populated
+  - [ ] Implement a convention for controllers to have a view model which can be populated #[235](https://github.com/revel/revel/issues/235)
   - [ ] Integrate all template related issues
   - [ ] Remove 30 second sleeps from CI #[613](https://github.com/revel/revel/issues/613)
     - [ ] Support for zero downtime upgrades #[261](https://github.com/revel/revel/issues/261)
