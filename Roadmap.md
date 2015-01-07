@@ -130,7 +130,7 @@ It's important that we provide various ways for app config, routes, etc to be ac
   - session
     - [ ] Improve session handling #[741](https://github.com/revel/revel/issues/741) #[743](https://github.com/revel/revel/issues/743)
   - logger
-    - [ ] Improve Revel's logger #[316](https://github.com/revel/revel/issues/316) #[554](https://github.com/revel/revel/issues/554) #[557](https://github.com/revel/revel/issues/557) #[676](https://github.com/revel/revel/issues/676)
+    - [ ] Improve Revel's logger #[316](https://github.com/revel/revel/issues/316) #[554](https://github.com/revel/revel/issues/554) #[557](https://github.com/revel/revel/issues/557) #[676](https://github.com/revel/revel/issues/676) #[822](https://github.com/revel/revel/issues/822)
   - cache
     - [ ] Filesystem Cache #[762](https://github.com/revel/revel/issues/762)
 
