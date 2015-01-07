@@ -145,5 +145,5 @@ It's important that we provide various ways for app config, routes, etc to be ac
 
 - Community Goals:
   - [ ] Revel Code Styleguide #[752](https://github.com/revel/revel/issues/752)
-  - [ ] Revel Speed Run #[748](https://github.com/revel/revel/issues/748)com/revel/revel/issues/721)
+  - [ ] Revel Speed Run #[748](https://github.com/revel/revel/issues/748)
   - [ ] Revel screencasts #[617](https://github.com/revel/revel/issues/617)
