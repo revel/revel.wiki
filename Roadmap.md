@@ -37,7 +37,7 @@ The majority of our effort here is increasing the modularity of the code within 
     - [ ] `Session`
     - [ ] `Controller`
     - [ ] `Filter`
-  - [x] Feature/sane http timeout defaults #[843](https://github.com/revel/revel/issues/843)
+  - [x] Feature/sane http timeout defaults #[837](https://github.com/revel/revel/issues/837) PR#[843](https://github.com/revel/revel/issues/843)
   - [x] Eagerly load templates in dev mode #[353](https://github.com/revel/revel/issues/353) PR#[844](https://github.com/revel/revel/pull/844)
   - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
