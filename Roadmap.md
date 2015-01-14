@@ -115,7 +115,7 @@ One critical piece of functionality that Revel is missing is the ability to quic
   - [ ] autoform #[718](https://github.com/revel/revel/issues/718)
 
 - `revel/cmd`:
-  - [ ] Add model/controller generation
+  - [ ] Add model/controller generation [Work in Progress](https://github.com/kishorevaishnav/revelgen)
   - [ ] Create new application in current directory #[348](https://github.com/revel/revel/issues/348)
   - [ ] Feature: `revel run` default to current detected package #[389](https://github.com/revel/revel/issues/389)
   - [ ] Feature: revel command terminal color support #[407](https://github.com/revel/revel/issues/407)
