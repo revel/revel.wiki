@@ -55,7 +55,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
   - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
   - [ ] production mode panic bug #[831](https://github.com/revel/revel/issues/831)
-  - [ ] Fixes template loading order whether watcher is enabled or not #[848](https://github.com/revel/revel/issues/844)
+  - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
 
 - `revel/cmd`:
   - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
