@@ -46,17 +46,22 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
-  - ~~[ ] Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
+  - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
   - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
   - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
   - [ ] add domain for cookie #[770](https://github.com/revel/revel/issues/770)
   - [ ] Add bower support to skeleton app #[727](https://github.com/revel/revel/issues/727)
   - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
+  - [ ] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
+  - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
+  - [ ] production mode panic bug #[831](https://github.com/revel/revel/issues/831)
+  - [ ] Fixes template loading order whether watcher is enabled or not #[848](https://github.com/revel/revel/issues/844)
 
 - `revel/cmd`:
   - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
   - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
   - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
+  - [ ] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
 
 - Community Goals:
   - [ ] Issue labels #[545](https://github.com/revel/revel/issues/545)
@@ -67,7 +72,8 @@ The majority of our effort here is increasing the modularity of the code within 
     - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
     - [x] Docs are obsolete, inaccessible TestRequest.testSuite #[791](https://github.com/revel/revel/issues/791)
     - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
-    - [ ] Some questions about revel & go docs #[793](https://github.com/revel/revel/issues/793)
+    - [x] Some questions about revel & go docs #[793](https://github.com/revel/revel/issues/793)
+  - [ ] RFCs to organize features #[827](https://github.com/revel/revel/issues/827)
 
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
@@ -88,6 +94,7 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] Expose http.Handler #[553](https://github.com/revel/revel/issues/553)
     - [ ] Remove HTTPS from Revel #[549](https://github.com/revel/revel/issues/549)
   - [ ] Add i18n templates #[746](https://github.com/revel/revel/issues/746)
+  - [ ] better default validation messages #[369](https://github.com/revel/revel/issues/369)
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
@@ -105,6 +112,7 @@ One critical piece of functionality that Revel is missing is the ability to quic
   - [ ] Choose official Revel ORM (e.g. [STORM](https://github.com/brendensoares/storm))
   - [ ] Replace concept of interceptors with controller methods and controller hierarchy #[420](https://github.com/revel/revel/issues/420)
   - [ ] Improve Filter API #[600](https://github.com/revel/revel/issues/600)
+  - [ ] autoform #[718](https://github.com/revel/revel/issues/718)
 
 - `revel/cmd`:
   - [ ] Add model/controller generation
