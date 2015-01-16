@@ -94,6 +94,7 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] Expose http.Handler #[553](https://github.com/revel/revel/issues/553)
     - [ ] Remove HTTPS from Revel #[549](https://github.com/revel/revel/issues/549)
   - [ ] Add i18n templates #[746](https://github.com/revel/revel/issues/746)
+  - [ ] Added i18n setting for unknown message value format #[852](https://github.com/revel/revel/issues/852)
   - [ ] better default validation messages #[369](https://github.com/revel/revel/issues/369)
 
 - Cross-Platform Support
