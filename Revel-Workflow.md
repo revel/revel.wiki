@@ -18,9 +18,10 @@ We organize and prioritize issues with labels.
   - `priority-must`
   - `priority-immediate`
 - accepted status
-  - `accepted`
+  - `accepted` The core team has accepted the RFC and scheduled its implementation.
     - `contributor ready` We may `accept` an RFC, but not be able to implement it ourselves soon. This label allows for our community to code a solution.
-  - `declined`
+  - `declined` The core team has decided not to accept the RFC's change into Revel.
+  - `wrong branch` A PR did not target the `develop` branch.
 - `needs RFC`
   If so, someone must take ownership of drafting the RFC. This should replace the current `feature` and `enhancement` labels. I feel like `bug`s should have their own RFC format to include reproduction steps, expect outcome vs actual, tested versions, etc. `support` labels should not be needed anymore if we force everyone to use stackoverflow.com.
 - `discuss` status
@@ -61,7 +62,10 @@ Always show gratitude for their effort~
 Thank you!
 ```
 
-Finally, set the PR's milestone to `Backlog` so that it won't get lost. If the contributor never corrects the issue, we may want to manually retarget the PR ourselves in order to improve Revel.
+Finally:
+- set the PR's milestone to `Backlog` (if the contributor never corrects the issue, we may want to manually retarget the PR ourselves in order to improve Revel)
+- prepend the issue's title with `[RETARGET]`.
+- label the issue with `wrong-branch` and `waiting for reply`
 
 
 ## Releasing
