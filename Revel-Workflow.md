@@ -1,4 +1,72 @@
-## Major/Minor Releases
+## GitHub Issues
+
+We use GH Issues primarily for reporting & fixing bugs and discussing & implementing features.
+
+### Labels
+
+We organize and prioritize issues with labels.
+
+- effort level
+  - `effort-minutes`
+    Will take up to 60 minutes to implement.
+  - `effort-hours`
+  - `effort-weeks`
+    These should be broken up into smaller items, we should never accept issues this large; too much uncertainty/risk
+- priority level (http://en.wikipedia.org/wiki/MoSCoW_method)
+  - `priority-could`
+  - `priority-should`
+  - `priority-must`
+  - `priority-immediate`
+- accepted status
+  - `accepted`
+    - `contributor ready` We may `accept` an RFC, but not be able to implement it ourselves soon. This label allows for our community to code a solution.
+  - `declined`
+- `needs RFC`
+  If so, someone must take ownership of drafting the RFC. This should replace the current `feature` and `enhancement` labels. I feel like `bug`s should have their own RFC format to include reproduction steps, expect outcome vs actual, tested versions, etc. `support` labels should not be needed anymore if we force everyone to use stackoverflow.com.
+- `discuss` status
+  - `waiting for reply` Often, we need more details from the contributor and this allows us to acknowledge that we have handled the issue as far as we can.
+- topic categories
+  - `#controller`
+  - `#log`
+  - `#template`
+  - `#modules`
+  - `#docs`
+  - etc, more ideas wanted.
+
+### Reviewing Pull Requests
+
+A valid PR will:
+- target `develop` branch
+- provide needed details to verify that real value is being added
+ - for bugs, steps to reproduce are required
+ - for enhancements, [an RFC](https://github.com/revel/rfcs) is required
+- be properly labelled by a team member (see labels in above list)
+
+#### Incorrect Branch Targeted by PR
+
+Unfortunately, most PR's target the wrong branch and GitHub does not allow us to easily correct the issue. We need to notify the contributor of the problem:
+```
+@`CONTRIBUTING_USERNAME` thanks for contributing to Revel!
+
+Please target the `develop` branch per [Revel's Contributing Guidelines](https://github.com/revel/revel/blob/master/CONTRIBUTING.md#how-revel-is-developed).
+```
+
+If the PR is addressing a bug, make sure to set clear expectations on what we need in order to accept the PR:
+```
+After that, please provide steps to reproduce the issue so we can ensure the problem you are attempting to solve is working as expected.
+```
+
+Always show gratitude for their effort~
+```
+Thank you!
+```
+
+Finally, set the PR's milestone to `Backlog` so that it won't get lost. If the contributor never corrects the issue, we may want to manually retarget the PR ourselves in order to improve Revel.
+
+
+## Releasing
+
+### Major/Minor Releases
 
 1. Test `develop` branch
  - Manually test Samples and unit tests
@@ -19,7 +87,7 @@
  - Revel mailing list
  - Revel IRC (freenode#revel)
 
-## Patch Releases
+### Patch Releases
 1. Confirm submitted issue/pull request is truly a critical issue
 2. Create patch branch for next patch version e.g. `patch-0.9.1`
 3. Commit one or more fixes for the patch release
