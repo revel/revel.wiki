@@ -8,6 +8,7 @@ Most recent article appear first.
 
 - 2014-10-25 [Frameworks: Necessary for large-scale software](http://www.evanjones.ca/frameworks-necessary-for-large-scale-software.html)
 - 2014-10-04 [Bugsnag in Go (`net/http` and Revel)](https://bugsnag.com/docs/notifiers/go)
+- 2014-07-18 [Choosing a Go web framework](http://madewithdrew.com/blog/choosing-a-go-web-framework/)
 - 2014-05-22 [Evaluating Go Frameworks](http://corner.squareup.com/2014/05/evaluating-go-frameworks.html)
 - 2014-05-12 [Building A Go Web App with Revel on Heroku](https://medium.com/@jatescher/building-a-go-web-app-with-revel-on-heroku-37247cc1d9a6)
 - 2014-05-01 [Round 9 Web Framework Benchmarks](http://www.techempower.com/benchmarks/#section=data-r9&hw=i7&test=fortune)
