@@ -42,7 +42,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
   - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
-  - [ ] Add IPv6 address support for jobs module access control #[481](https://github.com/revel/revel/issues/481)
+  - [ ] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481)
   - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
