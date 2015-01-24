@@ -42,7 +42,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
   - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
-  - [ ] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481)
+  - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6)
   - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
@@ -58,7 +58,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
 
 - `revel/cmd`:
-  - [ ] track current Revel version #[418](https://github.com/revel/revel/issues/418)
+  - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
   - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
   - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
   - [ ] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
