@@ -26,6 +26,8 @@ We organize and prioritize issues with labels.
   If so, someone must take ownership of drafting the RFC. This should replace the current `feature` and `enhancement` labels. I feel like `bug`s should have their own RFC format to include reproduction steps, expect outcome vs actual, tested versions, etc. `support` labels should not be needed anymore if we force everyone to use stackoverflow.com.
 - `discuss` status
   - `waiting for reply` Often, we need more details from the contributor and this allows us to acknowledge that we have handled the issue as far as we can.
+- `needs testing` status
+ - Applies to pull requests and marks a PR as pending further testing before being merged.
 - topic categories
   - `#controller`
   - `#log`
