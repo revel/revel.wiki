@@ -44,7 +44,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
   - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6) PR#[7](https://github.com/revel/modules/pull/7)
   - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
-  - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673)
+  - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
   - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
   - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
