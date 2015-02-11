@@ -30,6 +30,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
     - [x] `testing` TestSuite #[737](https://github.com/revel/revel/issues/737) #[810](https://github.com/revel/revel/issues/810)
     - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
+    - [ ] `config`  PR#[868](https://github.com/revel/revel/pull/868)
     - [ ] `Router`
     - [ ] `Server`
     - [ ] `Validation`
