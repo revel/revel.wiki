@@ -27,9 +27,9 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #[714](https://github.com/revel/revel/issues/714)
   - [x] Move `revel/revel/modules` to the `revel/modules` repo #[785](https://github.com/revel/revel/issues/785)
   - [x] Move `revel/revel/samples` to the `revel/samples` repo #[784](https://github.com/revel/revel/issues/784)
-  - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614)
-    - [x] `TestSuite` #[737](https://github.com/revel/revel/issues/737) #[810](https://github.com/revel/revel/issues/810)
-    - [ ] `Binder`
+  - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
+    - [x] `testing` TestSuite #[737](https://github.com/revel/revel/issues/737) #[810](https://github.com/revel/revel/issues/810)
+    - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
     - [ ] `Router`
     - [ ] `Server`
     - [ ] `Validation`
