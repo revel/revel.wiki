@@ -40,9 +40,8 @@ The majority of our effort here is increasing the modularity of the code within 
     - [ ] `Filter`
   - [x] Feature/sane http timeout defaults #[837](https://github.com/revel/revel/issues/837) PR#[843](https://github.com/revel/revel/issues/843) Bug Fix PR#[860](https://github.com/revel/revel/issues/860)
   - [x] Eagerly load templates in dev mode #[353](https://github.com/revel/revel/issues/353) PR#[844](https://github.com/revel/revel/pull/844)
-  - [ ] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
+  - [x] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
-  - [ ] Uncommented functions #[419](https://github.com/revel/revel/issues/419)
   - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6) PR#[7](https://github.com/revel/modules/pull/7)
   - [ ] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
