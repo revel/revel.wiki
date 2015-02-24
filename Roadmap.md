@@ -48,7 +48,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
   - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
   - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
-  - [ ] add domain for cookie #[770](https://github.com/revel/revel/issues/770)
+  - [x] add domain for cookie #[770](https://github.com/revel/revel/issues/770) PR#[882](https://github.com/revel/revel/pull/882)
   - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
   - [ ] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
   - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
