@@ -59,7 +59,6 @@ The majority of our effort here is increasing the modularity of the code within 
 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
-  - [ ] revel package doesn't read from go env #[742](https://github.com/revel/revel/issues/742)
   - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
   - [ ] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
 
