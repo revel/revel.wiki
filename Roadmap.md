@@ -64,7 +64,6 @@ The majority of our effort here is increasing the modularity of the code within 
 - Community Goals:
   - [ ] Issue labels #[545](https://github.com/revel/revel/issues/545)
     - [ ] Sync up labels/milestones in other repos #[721](https://github.com/revel/revel/issues/721)
-  - [ ] Security Review #[627](https://github.com/revel/revel/issues/627)
   - [ ] Update the Revel Manual to reflect current features
     - [ ] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
     - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
