@@ -58,7 +58,7 @@ The majority of our effort here is increasing the modularity of the code within 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
   - [x] log path error After revel build? #[763](https://github.com/revel/revel/issues/763)
-  - [ ] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
+  - [x] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
   - [x] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551) PR#[23](https://github.com/revel/cmd/pull/23)
 
 - Community Goals:
