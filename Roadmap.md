@@ -27,17 +27,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Move the `revel/revel/harness` to the `revel/cmd` repo since it's only used during build time. #[714](https://github.com/revel/revel/issues/714)
   - [x] Move `revel/revel/modules` to the `revel/modules` repo #[785](https://github.com/revel/revel/issues/785)
   - [x] Move `revel/revel/samples` to the `revel/samples` repo #[784](https://github.com/revel/revel/issues/784)
-  - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
-    - [x] `testing` TestSuite #[737](https://github.com/revel/revel/issues/737) #[810](https://github.com/revel/revel/issues/810)
-    - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
-    - [ ] `config`  PR#[868](https://github.com/revel/revel/pull/868)
-    - [ ] `Router`
-    - [ ] `Server`
-    - [ ] `Validation`
-    - [ ] `Watcher`
-    - [ ] `Session`
-    - [ ] `Controller`
-    - [ ] `Filter`
+  - [x] `testing` TestSuite #[737](https://github.com/revel/revel/issues/737) #[810](https://github.com/revel/revel/issues/810)
   - [x] Feature/sane http timeout defaults #[837](https://github.com/revel/revel/issues/837) PR#[843](https://github.com/revel/revel/issues/843) Bug Fix PR#[860](https://github.com/revel/revel/issues/860)
   - [x] Eagerly load templates in dev mode #[353](https://github.com/revel/revel/issues/353) PR#[844](https://github.com/revel/revel/pull/844)
   - [x] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
@@ -45,7 +35,6 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6) PR#[7](https://github.com/revel/modules/pull/7)
   - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
   - [x] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
-  - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
   - [x] add domain for cookie #[770](https://github.com/revel/revel/issues/770) PR#[882](https://github.com/revel/revel/pull/882)
   - [x] production mode panic bug #[831](https://github.com/revel/revel/issues/831) PR#[881](https://github.com/revel/revel/pull/881)
   - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
@@ -97,6 +86,17 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
   - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
+  - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
+    - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
+      - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
+    - [ ] `config`  PR#[868](https://github.com/revel/revel/pull/868)
+    - [ ] `Router`
+    - [ ] `Server`
+    - [ ] `Validation`
+    - [ ] `Watcher`
+    - [ ] `Session`
+    - [ ] `Controller`
+    - [ ] `Filter`
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
