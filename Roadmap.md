@@ -43,9 +43,8 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Add an option to trim whitespace from rendered HTML #[800](https://github.com/revel/revel/issues/800)
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
   - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6) PR#[7](https://github.com/revel/modules/pull/7)
-  - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
   - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
-  - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
+  - [x] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
   - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
   - [x] add domain for cookie #[770](https://github.com/revel/revel/issues/770) PR#[882](https://github.com/revel/revel/pull/882)
   - [x] production mode panic bug #[831](https://github.com/revel/revel/issues/831) PR#[881](https://github.com/revel/revel/pull/881)
@@ -97,6 +96,7 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
   - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
   - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
+  - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
