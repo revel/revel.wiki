@@ -40,6 +40,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
  - [x] Fixes reverse routing wildcard bug PR#[886](https://github.com/revel/revel/pull/886) #[869](https://github.com/revel/revel/issues/869)
   - [x] Fixes router app start bug without routes. PR #[855](https://github.com/revel/revel/pull/855)
+  - [x] Friendly URL template errors; Fixes template `url` func "index out of range" when param is `undefined` #[811](https://github.com/revel/revel/issues/811) PR#[880](https://github.com/revel/revel/pull/880)
 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
@@ -57,9 +58,8 @@ The majority of our effort here is increasing the modularity of the code within 
     - [ ] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
     - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
     - [x] Docs are obsolete, inaccessible TestRequest.testSuite #[791](https://github.com/revel/revel/issues/791)
-    - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
     - [x] Some questions about revel & go docs #[793](https://github.com/revel/revel/issues/793)
-  - [ ] RFCs to organize features #[827](https://github.com/revel/revel/issues/827)
+  - [x] RFCs to organize features #[827](https://github.com/revel/revel/issues/827)
 
 
 ## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
@@ -71,7 +71,7 @@ Further, Windows support has been poor and, due to other more important issues, 
 
 - `revel/revel`:
   - [ ] Implement a pluggable template engine
-  - [ ] Implement a convention for controllers to have a view model which can be populated #[235](https://github.com/revel/revel/issues/235)
+  - [ ] Implement a convention for controllers to have a view model which can be populated _mentioned in_ #[235](https://github.com/revel/revel/issues/235)
   - [ ] Integrate all template related issues
   - [ ] Remove 30 second sleeps from CI #[613](https://github.com/revel/revel/issues/613)
     - [ ] Support for zero downtime upgrades #[261](https://github.com/revel/revel/issues/261)
@@ -85,7 +85,6 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
   - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
   - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
-  - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
   - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
     - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
@@ -99,6 +98,10 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] `Controller`
     - [ ] `Filter`
   - [ ] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841)
+
+- `revel/revel.github.io`:
+  - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
+
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
