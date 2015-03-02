@@ -44,13 +44,10 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Remove built-in mailer in favor of 3rd party package #[783](https://github.com/revel/revel/issues/783)
   - [x] Allow local reverse proxy access to jobs module status page for IPv4/6 #[481](https://github.com/revel/revel/issues/481) PR#[6](https://github.com/revel/modules/pull/6) PR#[7](https://github.com/revel/modules/pull/7)
   - [ ] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
-  - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
   - [ ] ~~Rename `public` folder #[710](https://github.com/revel/revel/issues/710)~~
   - [ ] Add default http.Status code for render methods. #[728](https://github.com/revel/revel/issues/728)
   - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
   - [x] add domain for cookie #[770](https://github.com/revel/revel/issues/770) PR#[882](https://github.com/revel/revel/pull/882)
-  - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
-  - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
   - [x] production mode panic bug #[831](https://github.com/revel/revel/issues/831) PR#[881](https://github.com/revel/revel/pull/881)
   - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
  - [x] Fixes reverse routing wildcard bug PR#[886](https://github.com/revel/revel/pull/886) #[869](https://github.com/revel/revel/issues/869)
@@ -97,6 +94,9 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Added i18n setting for unknown message value format #[852](https://github.com/revel/revel/issues/852)
   - [ ] better default validation messages #[369](https://github.com/revel/revel/issues/369)
   - [ ] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
+  - [ ] Add extension support to `conf/routes` via `pathtree` #[659](https://github.com/revel/revel/issues/659)
+  - [ ] Missing error checks #[713](https://github.com/revel/revel/issues/713)
+  - [ ] template url func gives "index out of range" when param is undefined #[811](https://github.com/revel/revel/issues/811)
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
