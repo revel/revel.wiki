@@ -39,6 +39,7 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] production mode panic bug #[831](https://github.com/revel/revel/issues/831) PR#[881](https://github.com/revel/revel/pull/881)
   - [x] Fixes template loading order whether watcher is enabled or not #[844](https://github.com/revel/revel/issues/844)
  - [x] Fixes reverse routing wildcard bug PR#[886](https://github.com/revel/revel/pull/886) #[869](https://github.com/revel/revel/issues/869)
+  - [x] Fixes router app start bug without routes. PR #[855](https://github.com/revel/revel/pull/855)
 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
