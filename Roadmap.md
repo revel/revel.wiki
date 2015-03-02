@@ -98,6 +98,7 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] `Session`
     - [ ] `Controller`
     - [ ] `Filter`
+  - [ ] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841)
 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
