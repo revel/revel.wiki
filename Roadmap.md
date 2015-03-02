@@ -61,6 +61,9 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Use a separate directory for revel project binaries #[17](https://github.com/revel/cmd/pull/17) #[819](https://github.com/revel/revel/issues/819)
   - [x] Overwrite generated app files instead of deleting directory #[551](https://github.com/revel/revel/issues/551) PR#[23](https://github.com/revel/cmd/pull/23)
 
+- `revel/modules`:
+  - [x] Adds runtime pprof/trace support #[9](https://github.com/revel/modules/pull/9)
+
 - Community Goals:
   - [ ] Issue labels #[545](https://github.com/revel/revel/issues/545)
     - [ ] Sync up labels/milestones in other repos #[721](https://github.com/revel/revel/issues/721)
