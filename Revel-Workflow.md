@@ -10,8 +10,8 @@ We organize and prioritize issues with labels.
   - `effort-minutes`
     Will take up to 60 minutes to implement.
   - `effort-hours`
-  - `effort-weeks`
-    These should be broken up into smaller items, we should never accept issues this large; too much uncertainty/risk
+  - `effort-days`
+  - Issues any larger should be broken up into smaller items, we should never accept issues this large; too much uncertainty/risk
 - priority level (http://en.wikipedia.org/wiki/MoSCoW_method)
   - `priority-could`
   - `priority-should`
