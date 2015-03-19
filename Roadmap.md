@@ -41,6 +41,7 @@ The majority of our effort here is increasing the modularity of the code within 
  - [x] Fixes reverse routing wildcard bug PR#[886](https://github.com/revel/revel/pull/886) #[869](https://github.com/revel/revel/issues/869)
   - [x] Fixes router app start bug without routes. PR #[855](https://github.com/revel/revel/pull/855)
   - [x] Friendly URL template errors; Fixes template `url` func "index out of range" when param is `undefined` #[811](https://github.com/revel/revel/issues/811) PR#[880](https://github.com/revel/revel/pull/880)
+  - [ ] Make result compression conditional #[888](https://github.com/revel/revel/pull/888)
 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
