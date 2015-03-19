@@ -34,7 +34,15 @@ We organize and prioritize issues with labels.
   - `#template`
   - `#modules`
   - `#docs`
-  - etc, more ideas wanted.
+  - `#cache`
+  - `#config`
+  - `#build`
+  - `#jobs`
+  - `#routing`
+  - `#session`
+  - `#static`
+  - `#runtime`
+  - etc
 
 ### Reviewing Pull Requests
 
