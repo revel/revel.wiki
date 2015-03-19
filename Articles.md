@@ -34,6 +34,7 @@ Most recent article appear first.
 
 ## 2012
 
+- 2012-11-18 [Update: Running Revel apps on Heroku](http://traviscline.com/blog/2012/11/18/update-running-revel-apps-on-heroku/)
 - 2012-09-11 [Review of Revel](http://blog.whn.se/post/31347495049/revel)
 - 2012-09-10 [HackerNews Article](https://news.ycombinator.com/item?id=4499151)
 - 2012-09-08 [Run Revel Apps on Heroku](http://www.jamesward.com/2012/09/28/run-revel-apps-on-heroku)
