@@ -41,7 +41,10 @@ The majority of our effort here is increasing the modularity of the code within 
  - [x] Fixes reverse routing wildcard bug PR#[886](https://github.com/revel/revel/pull/886) #[869](https://github.com/revel/revel/issues/869)
   - [x] Fixes router app start bug without routes. PR #[855](https://github.com/revel/revel/pull/855)
   - [x] Friendly URL template errors; Fixes template `url` func "index out of range" when param is `undefined` #[811](https://github.com/revel/revel/issues/811) PR#[880](https://github.com/revel/revel/pull/880)
-  - [ ] Make result compression conditional #[888](https://github.com/revel/revel/pull/888)
+ - [ ] Make result compression conditional PR#[888](https://github.com/revel/revel/pull/888)
+ - [x] ensure routes are loaded before returning from OnAppStart callback PR#[884](https://github.com/revel/revel/pull/884)
+ - [x] Use "302 Found" HTTP code for redirect PR#[900](https://github.com/revel/revel/pull/900)
+ - [x] Fix broken fake app tests #[899](https://github.com/revel/revel/pull/899)
 
 - `revel/cmd`:
   - [x] track current Revel version #[418](https://github.com/revel/revel/issues/418) PR#[858](https://github.com/revel/revel/pull/858)
