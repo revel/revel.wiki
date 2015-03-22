@@ -60,8 +60,8 @@ The majority of our effort here is increasing the modularity of the code within 
   - [x] Issue labels #[545](https://github.com/revel/revel/issues/545)
     - [x] Sync up labels/milestones in other repos #[721](https://github.com/revel/revel/issues/721)
   - [ ] Update the Revel Manual to reflect current features
-    - [ ] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
-    - [ ] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
+    - [x] [revel/revel.github.io/32](https://github.com/revel/revel.github.io/issues/32)
+    - [x] [revel/revel.github.io/39](https://github.com/revel/revel.github.io/issues/39)
     - [x] Docs are obsolete, inaccessible TestRequest.testSuite #[791](https://github.com/revel/revel/issues/791)
     - [x] Some questions about revel & go docs #[793](https://github.com/revel/revel/issues/793)
   - [x] RFCs to organize features #[827](https://github.com/revel/revel/issues/827)
