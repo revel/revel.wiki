@@ -2,3 +2,7 @@ Planned and past meetings and their notes are collected here.
 
 - [[2015-01-03|Meetings 2015-01-03]]
 - [[2014-04-24|Meetings 2014-04-24]]
+
+## Next Meeting Agenda
+
+- Decide roadmap for `revel/cmd` [See Comment](https://github.com/revel/cmd/pull/27#issuecomment-86171251)
