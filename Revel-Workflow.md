@@ -85,9 +85,11 @@ Finally:
 1. Test `develop` branch
  - Manually test Samples and unit tests
  - Confirm Travis CI tests pass
+ - Remove `develop` from `.travis.yml`
 2. Draft Release
  - Tag master according to [Semantic Versioning](http://semver.org)
  - Add notes to match our common release format
+ - Cover instructions to transition any breaking changes
 3. Readme.md
  - Update current version number
 4. Update Revel Website
