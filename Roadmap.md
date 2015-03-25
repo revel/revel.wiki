@@ -75,6 +75,7 @@ We need to add support for additional content markups (e.g. HAML, Mustache, etc)
 Further, Windows support has been poor and, due to other more important issues, has been neglected. We need to resolve Windows related build issues.
 
 - `revel/revel`:
+  - [ ] Asset pipeline PR#[901](https://github.com/revel/revel/pull/901)
   - [ ] Implement a pluggable template engine
   - [ ] Implement a convention for controllers to have a view model which can be populated _mentioned in_ #[235](https://github.com/revel/revel/issues/235)
   - [ ] Integrate all template related issues
