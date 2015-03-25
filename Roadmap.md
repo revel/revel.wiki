@@ -103,9 +103,13 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] `Controller`
     - [ ] `Filter`
   - [ ] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841)
+  - [ ] Added syslog in revel.go PR#[697](https://github.com/revel/revel/issues/697)
 
 - `revel/revel.github.io`:
   - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
+
+- `revel/modules`:
+  - [ ] Minor improvement on testrunner module PR#[820](https://github.com/revel/revel/issues/820) **RETARGET**
 
 
 - Cross-Platform Support
