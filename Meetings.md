@@ -11,3 +11,5 @@ Planned and past meetings and their notes are collected here.
 ### Agenda
 
 - Decide roadmap for `revel/cmd` [See Comment](https://github.com/revel/cmd/pull/27#issuecomment-86171251)
+- Discuss release candidate workflow to release more often
+- Decide on repo workflow e.g. branches, releases/tags, milestones
