@@ -8,9 +8,6 @@
 - NotZippy (notzippy)
   - Timezone: ?
   - Location: ?
-- Lander (landaire)
-  - Timezone: PST / GMT-8
-  - Location: WA, USA
 - Pete (pedromorgan)
   - Timezone: GMT + 0
   - Location: Wales, UK
@@ -24,3 +21,6 @@
 - Rob (robfig)
   - Timezone: EST / GMT-5
   - Location: NY, USA
+- Lander (landaire)
+  - Timezone: PST / GMT-8
+  - Location: WA, USA
