@@ -4,6 +4,15 @@ This is a central place to track articles about Revel. Hopefully, it will allow 
 
 Most recent article appear first.
 
+## 2015
+
+- 2015-02-07 [Improving Gorp Integration with Revel and Adding Transaction Support](http://whizdumb.me/2015/02/07/improving-gorm-integration-with-revel-and-adding-transaction-support/)
+- 2015-02-05 [Integrating Role-based Access Control to Revel app](http://whizdumb.me/2015/02/05/integrating-role-based-access-control-to-revel-app/)
+- 2015-02-02 [Redirecting from Filters in Revel](http://whizdumb.me/2015/02/02/redirecting-from-filters-in-revel/)
+- 2015-02-01 [Validating Domain Objects in Revel](http://whizdumb.me/2015/02/01/validating-domain-objects-in-revel/)
+- 2015-01-30 [Integratin Gorp with Revel](http://whizdumb.me/2015/01/30/integrating-gorp-with-revel/)
+- 2015-01-31 [Implementing Custom Filters in Revel](http://whizdumb.me/2015/01/31/implementing-custom-filters-in-revel/)
+
 ## 2014
 
 - 2014-10-25 [Frameworks: Necessary for large-scale software](http://www.evanjones.ca/frameworks-necessary-for-large-scale-software.html)
