@@ -14,3 +14,4 @@ Planned and past meetings and their notes are collected here.
 - Discuss release candidate workflow to release more often
 - Decide on repo workflow e.g. branches, releases/tags, milestones
 - Decide on open RFCs
+- Decide on roadmap priority and effort for all outstanding features/issues/PRs and adjust roadmap as needed
