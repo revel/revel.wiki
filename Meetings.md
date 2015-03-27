@@ -15,3 +15,6 @@ Planned and past meetings and their notes are collected here.
 - Decide on repo workflow e.g. branches, releases/tags, milestones
 - Decide on open RFCs
 - Decide on roadmap priority and effort for all outstanding features/issues/PRs and adjust roadmap as needed
+- Enhance GH labels
+ - `pending-todos`
+ - `pending-reply` instead of `waiting for reply`
