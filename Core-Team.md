@@ -6,7 +6,7 @@
   - Timezone: EST / GMT-5
   - Location: NY, USA
 - NotZippy (notzippy)
-  - Timezone: ?
+  - Timezone: PDT
   - Location: ?
 - Pete (pedromorgan)
   - Timezone: GMT + 0
