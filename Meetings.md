@@ -20,3 +20,5 @@ Planned and past meetings and their notes are collected here.
  - `pending-reply` instead of `waiting for reply`
 - Get new website working
   - https://github.com/revel/revel/issues/857
+- Get micro refactoring initiative under way
+  - https://github.com/revel/cmd/pull/27
