@@ -6,7 +6,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Friday, April 2, 2015 @ 9pm PDT
+- Friday, April 10, 2015 @ 11pm PDT/ 6am UTC
 
 ### Agenda
 
