@@ -11,11 +11,11 @@
 - Pete (pedromorgan)
   - Timezone: GMT + 0
   - Location: Wales, UK
+- Alex (anonx)
+  - Timezone: GMT+6
+  - Location: ?
 
 ## Active Community Members
-- Alex (anonx)
-  - Timezone: CST / GMT-6
-  - Location: TX, USA
 
 ## Legacy Contributors
 - Rob (robfig)
