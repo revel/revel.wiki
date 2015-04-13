@@ -2,4 +2,4 @@
 
 # Revel WWW Tasks
 
-- [ ] `modules/csrf` needs a README.md
+- [ ] `modules/csrf` needs a README.md (@anonx: a bit more than just readme, right? [#788](https://github.com/revel/revel/issues/788))
