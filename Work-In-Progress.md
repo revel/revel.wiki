@@ -12,7 +12,7 @@
 
 ## New architecture
 
-- [ ] Identify what we expect from modules. *Are we satisfied with their current behaviour ([#911](https://github.com/revel/revel/issues/911#issuecomment-87065159))?*
+- [ ] Identify what we expect from modules. *Are we satisfied with their current behaviour ([#924](https://github.com/revel/revel/issues/924))?*
 - [ ] Prepare RFCs
   - [ ] `revel` task runner and file watcher
   - [ ] `handlers` generation
