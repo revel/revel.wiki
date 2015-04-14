@@ -12,4 +12,10 @@
 
 ## New architecture
 
-// TODO: add elements to this section.
+- [ ] Identify what we expect from modules. *Are we satisfied with their current behaviour ([#911](https://github.com/revel/revel/issues/911#issuecomment-87065159))?*
+- [ ] Prepare RFCs
+  - [ ] `revel` task runner and file watcher
+  - [ ] `handlers` generation
+  - [ ] `routes` generation
+  - [ ] new validation mechanism (that can extract info from `struct` tags)
+  - [ ] new `Filter`s (?)
