@@ -1,11 +1,10 @@
 - http://pixelparty.us - PixelParty! Social web art
-- https://leanote.com/ - Leanote
+- https://leanote.com - Not Just A Notebook! Knowledge, Blog, Sharing, Cooperation... all in leanote
 - http://mods.io - Minecraft Mods
 - https://outspokenlanguage.com - Mandarin Chinese Learning Program
 - https://commands.com - User-driven Collection of Useful Commands
 - https://www.nafinn.org - North American Finn Class
 - http://landaire.net/projects - Personal Project Site
-- https://leanote.com - Not Just A Notebook! Knowledge, Blog, Sharing, Cooperation... all in leanote
 - http://www.shanpow.com - Hillside network: a platform for publishing book reviews (?)
 - http://gorevel.cn - Revel community web-site in Chinese: translation of docs, list of apps in the wild, forum.
 - http://www.bianyi.cc - Website of ZEN Production
