@@ -8,7 +8,7 @@
 
 - [ ] Identify the goals of the project. What are we trying to achieve? *Create a framework for rapid development that has high performance? Propose a new solution to web-developers for doing something in a better way?*
 - [ ] Decide how those goals can be achieved. *Implement some specific features? New architecture? Finalize API? Something else?*
-- [ ] Promotion (if we have such a goal). *Better docs? Community websites where people can discuss Revel (I like Hugo's Discourse based http://discuss.gohugo.io/) / find Revellers to work on some projects? SO is OK, but more friendly community without a karmawhoring doesn't hurt either, does it?*
+- [ ] Promotion (if we have such a goal). *Better docs? Community websites where people can discuss Revel (I like Hugo's Discourse based http://discuss.gohugo.io/) / find Revellers to work on some projects (like Ember's http://jobs.emberjs.com/)? SO is OK, but more friendly community without a karmawhoring doesn't hurt either, does it?*
 
 ## New architecture
 
