@@ -64,7 +64,7 @@ Further, Windows support has been poor and, due to other more important issues, 
 - Cross-Platform Support
   - [ ] Support zero downtime restarts #[690](https://github.com/revel/revel/issues/690) #[747](https://github.com/revel/revel/issues/747)
   - [ ] Expose harness to allow control of hot reload #[758](https://github.com/revel/revel/issues/758)
-  - [ ] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260) #[270](https://github.com/revel/revel/issues/270) #[505](https://github.com/revel/revel/issues/505)
+  - [ ] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260) #[270](https://github.com/revel/revel/issues/270) #[505](https://github.com/revel/revel/issues/505) #[928](https://github.com/revel/revel/pull/928)
 
 
 ## v0.14 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.14+is%3Aopen+-label%3Asupport)
