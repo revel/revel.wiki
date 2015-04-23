@@ -47,6 +47,7 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Added syslog in revel.go PR#[697](https://github.com/revel/revel/issues/697)
   - [ ] non-fatal errors when building #[908](https://github.com/revel/revel/issues/908)
  - [ ] Add PutForm method in testing framework #[895](https://github.com/revel/revel/issues/895) PR#[898](https://github.com/revel/revel/issues/898)
+  - [ ] Request log PR#[913](https://github.com/revel/revel/issues/913)
 
 - `revel/revel.github.io`:
   - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
