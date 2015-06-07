@@ -9,28 +9,28 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 5. **Design Lead** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
 
 ## Active Contributors
-- Brenden (brendensoares) [BDFL?]
+- Brenden ([@brendensoares](https://github.com/brendensoares)) [BDFL?]
   - Timezone: PST / GMT-8
   - Location: NV, USA
-- Justin (pushrax)
+- Justin ([@pushrax](https://github.com/pushrax))
   - Timezone: EST / GMT-5
   - Location: NY, USA
-- NotZippy (notzippy)
+- NotZippy ([@notzippy](https://github.com/notzippy))
   - Timezone: PDT
   - Location: ?
-- Pete (pedromorgan)
+- Pete ([@pedromorgan](https://github.com/pedromorgan))
   - Timezone: GMT + 0
   - Location: Wales, UK
-- Alex (anonx)
+- Alex ([@anonx](https://github.com/anonx))
   - Timezone: GMT+6
   - Location: ?
 
 ## Active Community Members
 
 ## Legacy Contributors
-- Rob (robfig)
+- Rob ([@robfig](https://github.com/robfig))
   - Timezone: EST / GMT-5
   - Location: NY, USA
-- Lander (landaire)
+- Lander ([@landaire](https://github.com/landaire))
   - Timezone: PST / GMT-8
   - Location: WA, USA
