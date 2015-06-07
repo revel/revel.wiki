@@ -21,9 +21,6 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Pete ([@pedromorgan](https://github.com/pedromorgan))
   - Timezone: GMT + 0
   - Location: Wales, UK
-- Alex ([@anonx](https://github.com/anonx))
-  - Timezone: GMT+6
-  - Location: ?
 
 ## Active Community Members
 
@@ -34,3 +31,6 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Lander ([@landaire](https://github.com/landaire))
   - Timezone: PST / GMT-8
   - Location: WA, USA
+- Alex ([@anonx](https://github.com/anonx))
+  - Timezone: GMT+6
+  - Location: Bishkek, KG
