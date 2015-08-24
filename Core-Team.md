@@ -21,6 +21,9 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Pete ([@pedromorgan](https://github.com/pedromorgan))
   - Timezone: GMT + 0
   - Location: Wales, UK
+- Levi ([@levilovelock](https://github.com/levilovelock))
+  - Timezone: AEST / GMT+10
+  - Location: Sydney, Australia
 
 ## Active Community Members
 
