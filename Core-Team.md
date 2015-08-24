@@ -24,6 +24,9 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Levi ([@levilovelock](https://github.com/levilovelock))
   - Timezone: AEST / GMT+10
   - Location: Sydney, Australia
+- David ([@davidhunter](https://github.com/davidhunter))
+  - Timezone: EST / GMT-4
+  - Location: Toronto, Canada
 
 ## Active Community Members
 
