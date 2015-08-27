@@ -27,6 +27,9 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - David ([@davidhunter](https://github.com/davidhunter))
   - Timezone: EST / GMT-4
   - Location: Toronto, Canada
+- Kishore ([@kishorevaishnav](https://github.com/kishorevaishnav))
+  - Timezone: PST
+  - Location: OR, USA
 
 ## Active Community Members
 
