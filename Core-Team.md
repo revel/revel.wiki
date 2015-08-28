@@ -13,9 +13,6 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
   - IRC: xsism
   - Timezone: PDT / GMT-7/8
   - Location: NV, USA
-- Justin ([@pushrax](https://github.com/pushrax))
-  - Timezone: EST / GMT-5
-  - Location: NY, USA
 - NotZippy ([@notzippy](https://github.com/notzippy))
   - Timezone: PDT
   - Location: ?
@@ -45,3 +42,6 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Alex ([@anonx](https://github.com/anonx))
   - Timezone: GMT+6
   - Location: Bishkek, KG
+- Justin ([@pushrax](https://github.com/pushrax))
+  - Timezone: EST / GMT-5
+  - Location: NY, USA
