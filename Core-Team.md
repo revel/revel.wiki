@@ -11,7 +11,7 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 ## Active Contributors
 - Brenden ([@brendensoares](https://github.com/brendensoares))
   - IRC: xsism
-  - Timezone: PST / GMT-8
+  - Timezone: PDT / GMT-7/8
   - Location: NV, USA
 - Justin ([@pushrax](https://github.com/pushrax))
   - Timezone: EST / GMT-5
