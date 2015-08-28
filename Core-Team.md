@@ -9,7 +9,8 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 5. **Design Lead** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
 
 ## Active Contributors
-- Brenden ([@brendensoares](https://github.com/brendensoares)) [BDFL?]
+- Brenden ([@brendensoares](https://github.com/brendensoares))
+  - IRC: xsism
   - Timezone: PST / GMT-8
   - Location: NV, USA
 - Justin ([@pushrax](https://github.com/pushrax))
