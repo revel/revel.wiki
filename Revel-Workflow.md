@@ -2,6 +2,8 @@
 
 We use GH Issues primarily for reporting & fixing bugs and discussing & implementing features.
 
+We'll use the following workflow to identify priorities and next steps for any issues filed. Some issues will require more planning and discussion while others will have a clear solution leading to a mergeable PR.
+
 ### Labels
 
 We organize and prioritize issues with labels.
@@ -18,9 +20,9 @@ We organize and prioritize issues with labels.
   - `priority-must`
   - `priority-immediate`
 - accepted status
-  - `accepted` The core team has accepted the RFC and scheduled its implementation.
+  - `accepted` The core team has accepted the PR for release or RFC for implementation.
     - `contributor ready` We may `accept` an RFC, but not be able to implement it ourselves soon. This label allows for our community to code a solution.
-  - `declined` The core team has decided not to accept the RFC's change into Revel.
+  - `declined` The core team has decided not to accept the RFC or PR into Revel.
   - `wrong branch` A PR did not target the `develop` branch.
 - `needs RFC`
   If so, someone must take ownership of drafting the RFC. This should replace the current `feature` and `enhancement` labels. I feel like `bug`s should have their own RFC format to include reproduction steps, expect outcome vs actual, tested versions, etc. `support` labels should not be needed anymore if we force everyone to use stackoverflow.com.
@@ -50,7 +52,7 @@ A valid PR will:
 - target `develop` branch
 - provide needed details to verify that real value is being added
  - for bugs, steps to reproduce are required
- - for enhancements, [an RFC](https://github.com/revel/rfcs) is required
+ - for enhancements, [an RFC](https://github.com/revel/rfcs) is often required for significant changes
 - be properly labelled by a team member (see labels in above list)
 
 #### Incorrect Branch Targeted by PR
