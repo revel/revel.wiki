@@ -45,7 +45,6 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] `Filter`
   - [ ] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841) PR#[891](https://github.com/revel/revel/pull/891)
   - [ ] Added syslog in revel.go PR#[697](https://github.com/revel/revel/issues/697)
-  - [ ] non-fatal errors when building #[908](https://github.com/revel/revel/issues/908)
  - [ ] Add PutForm method in testing framework #[895](https://github.com/revel/revel/issues/895) PR#[898](https://github.com/revel/revel/issues/898)
   - [ ] Request log PR#[913](https://github.com/revel/revel/issues/913)
  - [x] always use HttpOnly and default to Secure cookies PR#[943](https://github.com/revel/revel/issues/943)
@@ -60,7 +59,8 @@ Further, Windows support has been poor and, due to other more important issues, 
 
 - `revel/cmd`:
   - [x] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
-  - [x] Ignore missing temporary directories in build.cleanDir PR#[31](https://github.com/revel/cmd/issues/31)
+  - [x] Ignore missing temporary directories in build.cleanDir PR#[31](https://github.com/revel/cmd/pull/31)
+    - [x] non-fatal errors when building #[908](https://github.com/revel/revel/issues/908)
 
 
 - Cross-Platform Support
