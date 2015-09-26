@@ -58,7 +58,7 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] Add Testrunner bootstrap panels per test group PR#[12](https://github.com/revel/modules/pull/12)
 
 - `revel/cmd`:
-  - [ ] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
+  - [x] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
 
 
 - Cross-Platform Support
