@@ -60,6 +60,7 @@ Further, Windows support has been poor and, due to other more important issues, 
 
 - `revel/cmd`:
   - [x] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
+  - [x] Ignore missing temporary directories in build.cleanDir PR#[31](https://github.com/revel/cmd/issues/31)
 
 
 - Cross-Platform Support
