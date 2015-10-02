@@ -60,6 +60,7 @@ Further, Windows support has been poor and, due to other more important issues, 
   - test runner enhancements
     - [ ] Minor improvement on testrunner module PR#[820](https://github.com/revel/revel/issues/820) **RETARGET**
     - [ ] Add Testrunner bootstrap panels per test group PR#[12](https://github.com/revel/modules/pull/12)
+ - [ ] Fix CSRF module issues #[788](https://github.com/revel/revel/issues/788)
 
 - `revel/cmd`:
   - [x] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
