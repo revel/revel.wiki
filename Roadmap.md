@@ -50,6 +50,7 @@ Further, Windows support has been poor and, due to other more important issues, 
  - [x] always use HttpOnly and default to Secure cookies PR#[943](https://github.com/revel/revel/issues/943)
  - [ ] Documents `watch.gopath` per revel/revel#153 PR#[991](https://github.com/revel/revel/pull/991)
  - [ ] Renamed `watcher` config to `watch` to be consistent PR#[992](https://github.com/revel/revel/pull/992)
+ - [ ] Corrects package path for go-cache per revel/revel#983 PR#[993](https://github.com/revel/revel/pull/993)
 
 - `revel/revel.github.io`:
   - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
