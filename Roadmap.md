@@ -35,7 +35,7 @@ Further, Windows support has been poor and, due to other more important issues, 
   - [ ] Create sub-packages: #[614](https://github.com/revel/revel/issues/614) [meeting notes](https://github.com/revel/revel/wiki/Meetings-2015-01-03)
     - [ ] `binding` PR#[872](https://github.com/revel/revel/pull/872)
       - [ ] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
-    - [ ] `config`  PR#[868](https://github.com/revel/revel/pull/868)
+    - [X] `config`  PR#[868](https://github.com/revel/revel/pull/868)
     - [ ] `Router`
     - [ ] `Server`
     - [ ] `Validation`
@@ -43,7 +43,7 @@ Further, Windows support has been poor and, due to other more important issues, 
     - [ ] `Session`
     - [ ] `Controller`
     - [ ] `Filter`
-  - [ ] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841) PR#[891](https://github.com/revel/revel/pull/891)
+  - [X] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841) PR#[891](https://github.com/revel/revel/pull/891)
   - [ ] Added syslog in revel.go PR#[697](https://github.com/revel/revel/issues/697)
  - [ ] Add PutForm method in testing framework #[895](https://github.com/revel/revel/issues/895) PR#[898](https://github.com/revel/revel/issues/898)
   - [ ] Request log PR#[913](https://github.com/revel/revel/issues/913)
