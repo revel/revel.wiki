@@ -18,7 +18,6 @@ We organize and prioritize issues with labels.
   - `priority-could`
   - `priority-should`
   - `priority-must`
-  - `priority-immediate`
 - accepted status
   - `accepted` The core team has accepted the PR for release or RFC for implementation.
     - `contributor ready` We may `accept` an RFC, but not be able to implement it ourselves soon. This label allows for our community to code a solution.
