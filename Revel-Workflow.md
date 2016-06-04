@@ -87,19 +87,19 @@ Finally:
  - Manually test Samples and unit tests
  - Confirm Travis CI tests pass
  - Remove `develop` from `.travis.yml`
+ - Update `README.md` necessary thing for current release
  - Merge them to respective `master` branch
-2. Draft Release
- - Tag master according to [Semantic Versioning](http://semver.org)
+2. Create Release tag
+ - Tag `master` branch according to [Semantic Versioning](http://semver.org)
+  - Repo's {`revel`, `cmd`, `config`, `modules`, `cron`, `samples`, `heroku-buildpack-go-revel`}
  - Add notes to match our common release format
  - Cover instructions to transition any breaking changes
-3. Readme.md
- - Update current version number
-4. Update Revel Website
+3. Update Revel Website `revel.github.io`
  - Update godocs to new release code
- - Manual matches new release changes
-5. Publish Drafted Release
- - Merge `develop` branch to `master` branch
-6. Announce Release
+ - Manual matches new release changes 
+ - Finally merge `develop` branch into master
+ - Tag `master` branch according to [Semantic Versioning](http://semver.org)
+4. Announce Release
  - Reddit /r/golang
  - Golang-nuts mailing list
  - Revel mailing list
