@@ -83,10 +83,11 @@ Finally:
 
 ### Major/Minor Releases
 
-1. Test `develop` branch
+1. Test `develop` branch in repo {`revel`, `cmd`, `config`, `modules`, `cron`}
  - Manually test Samples and unit tests
  - Confirm Travis CI tests pass
  - Remove `develop` from `.travis.yml`
+ - Merge them to respective `master` branch
 2. Draft Release
  - Tag master according to [Semantic Versioning](http://semver.org)
  - Add notes to match our common release format
