@@ -19,12 +19,9 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Pete ([@pedromorgan](https://github.com/pedromorgan))
   - Timezone: GMT + 0
   - Location: Wales, UK
-- David ([@davidhunter](https://github.com/davidhunter))
-  - Timezone: EST / GMT-4
-  - Location: Toronto, Canada
-- Kishore ([@kishorevaishnav](https://github.com/kishorevaishnav))
-  - Timezone: PST
-  - Location: OR, USA
+- Jeeva ([@jeevatkm](https://github.com/jeevatkm))
+  - Timezone: PDT / GMT-7/8
+  - Location: LA, USA
 
 ## Active Community Members
 
@@ -41,3 +38,9 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
 - Justin ([@pushrax](https://github.com/pushrax))
   - Timezone: EST / GMT-5
   - Location: NY, USA
+- David ([@davidhunter](https://github.com/davidhunter))
+  - Timezone: EST / GMT-4
+  - Location: Toronto, Canada
+- Kishore ([@kishorevaishnav](https://github.com/kishorevaishnav))
+  - Timezone: PST
+  - Location: OR, USA
