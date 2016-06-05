@@ -7,7 +7,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- TBD
+- Thursday, June 9th @ 9pm PST
 
 ### Agenda
 
