@@ -7,43 +7,6 @@ In order to reach v1.0 of Revel we must organize and prioritize the targeted fea
 ## Backlog [see issues](https://github.com/revel/revel/issues?q=is%3Aopen+-label%3Asupport+milestone%3ABacklog)
 These are lower priority issues that have yet to be scheduled for release.
 
-## v0.13 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.13+is%3Aopen+-label%3Asupport)
-
-#### Due to various reason `v0.13` roadmap shrink into smaller than expected. However `v0.13` brings stability, enhancements, bug fixes.
-
-- `revel/revel`:
-  - [x] Revel identifies current `GOPATH` performs `new` sort of relative to dir [#1004](https://github.com/revel/revel/issues/1004)
-  - [x] Remove 30 second sleeps from CI #[613](https://github.com/revel/revel/issues/613)
-  - [x] Added InitServer function returning the http handler [#879](https://github.com/revel/revel/issues/879)
-  - [x] Added i18n setting for unknown message value format #[852](https://github.com/revel/revel/issues/852)
-  - [x] Search modules for message files as well #[828](https://github.com/revel/revel/pull/828)
-  - [x] Symbolic Walker #[673](https://github.com/revel/revel/issues/673) PR#[867](https://github.com/revel/revel/issues/867) revel/cmd#[20](https://github.com/revel/cmd/issues/20)
-  - [x] Binder: Multipart io.Reader parameters needs to be closed. #[756](https://github.com/revel/revel/issues/756)
-  - [x] `config`  PR#[868](https://github.com/revel/revel/pull/868)
-  - [x] UTF-8 should be considered for length related validators #[841](https://github.com/revel/revel/issues/841) PR#[891](https://github.com/revel/revel/pull/891)
-  - [x] Add PutForm method in testing framework #[895](https://github.com/revel/revel/issues/895) PR#[898](https://github.com/revel/revel/issues/898)
-  - [x] Request log PR#[913](https://github.com/revel/revel/issues/913)
-  - [x] always use HttpOnly and default to Secure cookies PR#[943](https://github.com/revel/revel/issues/943)
-  - [x] Documents `watch.gopath` per revel/revel#153 PR#[991](https://github.com/revel/revel/pull/991)
-  - [x] Renamed `watcher` config to `watch` to be consistent PR#[992](https://github.com/revel/revel/pull/992)
-
-- `revel/revel.github.io`:
-  - [ ] additional doc for the magical Render() functions #[235](https://github.com/revel/revel/issues/235)
-  - [ ] Update index.ms (change how samples repo is installed) PR#[85](https://github.com/revel/revel.github.io/pull/85)
-
-- `revel/modules`:
-  - test runner enhancements
-    - [x] Minor improvement on testrunner module PR#[820](https://github.com/revel/revel/issues/820)
-    - [x] Add Testrunner bootstrap panels per test group PR#[12](https://github.com/revel/modules/pull/12)
-
-- `revel/cmd`:
-  - [x] Improve route generation warnings PR#[25](https://github.com/revel/cmd/issues/25)
-  - [x] Ignore missing temporary directories in build.cleanDir PR#[31](https://github.com/revel/cmd/pull/31)
-    - [x] non-fatal errors when building #[908](https://github.com/revel/revel/issues/908)
-
-- Cross-Platform Support
-  - [x] Slashes should be normalized in paths #[260](https://github.com/revel/revel/issues/260) #[270](https://github.com/revel/revel/issues/270) #[505](https://github.com/revel/revel/issues/505) #[928](https://github.com/revel/revel/pull/928)
-
 
 ## v0.14 [see issues](https://github.com/revel/revel/issues?q=milestone%3Av0.14+is%3Aopen+-label%3Asupport)
 
