@@ -17,4 +17,7 @@ Planned and past meetings and their notes are collected here.
 - Use of dependency managers
   - [`godep`](https://github.com/tools/godep) - problem with modules that's described above.
   - [`vendor`](https://github.com/kardianos/vendor) - problem with generated files. They include external imports thus after you call `vendor init` those files are regenerated. The solution is to use only local dependencies in generated files.
+- Organization
+  - Convert Roadmap to GH issues backlog
+  - Prioritize and estimate backlog
 - TBD
