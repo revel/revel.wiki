@@ -87,14 +87,14 @@ Finally:
  - Update release build date in `revel/version.go`
  - Manually test Samples and unit tests
  - Update `README.md` necessary thing for current release
- - Push `develop` branch and Confirm Travis CI tests pass
+ - Push `develop` branch and Confirm Travis CI build pass
 2. Merge and Create Release tag
  - Merge them to respective `master` branch in order (important)
-  - { `cron`, `modules`, `config`, `cmd`, `revel` }
+   - { `cron`, `modules`, `config`, `cmd`, `revel` }
  - Tag `master` branch according to [Semantic Versioning](http://semver.org)
-  - Repo's {`revel`, `cmd`, `config`, `modules`, `cron`, `samples`, `heroku-buildpack-go-revel`}
+   - Repo's {`revel`, `cmd`, `config`, `modules`, `cron`, `samples`, `heroku-buildpack-go-revel`}
  - Add Release notes to `revel/revel` repo, please refer [previous release notes](https://github.com/revel/revel/releases/tag/v0.13.0) for guidance 
-  - Cover instructions to transition any breaking changes
+   - Cover instructions to transition any breaking changes
 3. Update Revel Website `revel.github.io`
  - Update `_data/version.yaml` for release
  - Manual matches new release changes 
