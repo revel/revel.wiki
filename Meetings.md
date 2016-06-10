@@ -7,7 +7,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Thursday, June 9th @ 9pm PST
+- Thursday, June 16th @ 9pm PST
 
 ### Agenda
 
@@ -20,4 +20,3 @@ Planned and past meetings and their notes are collected here.
 - Organization
   - Convert Roadmap to GH issues backlog
   - Prioritize and estimate backlog
-- TBD
