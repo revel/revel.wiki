@@ -21,3 +21,4 @@ Planned and past meetings and their notes are collected here.
 - Organization
   - Convert Roadmap to GH issues backlog
   - Prioritize and estimate backlog
+  - Figure out how to best aggregate common issues into single parent issues for tracking and completion. [example](https://github.com/revel/revel/search?q=gdb&type=Issues&utf8=%E2%9C%93)
