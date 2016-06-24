@@ -9,7 +9,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Thursday, June 16th @ 9pm PST
+- Thursday, June 30th @ 9pm PST
 
 ### Agenda
 
@@ -20,9 +20,6 @@ Planned and past meetings and their notes are collected here.
   - [`godep`](https://github.com/tools/godep) - problem with modules that's described above.
   - [`vendor`](https://github.com/kardianos/vendor) - problem with generated files. They include external imports thus after you call `vendor init` those files are regenerated. The solution is to use only local dependencies in generated files.
 - Organization
-  - Convert Roadmap to GH issues backlog
-  - Prioritize and estimate backlog
-  - Figure out how to best aggregate common issues into single parent issues for tracking and completion. examples: [gdb/debugging](https://github.com/revel/revel/search?q=gdb&type=Issues&utf8=%E2%9C%93), auth/acl
   - [RFC format and workflow](https://github.com/revel/revel/issues/827)
   - Documenting workflow (i.e. in GH wiki)
     - https://en.wikipedia.org/wiki/Risk_Matrix
