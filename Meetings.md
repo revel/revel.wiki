@@ -24,3 +24,4 @@ Planned and past meetings and their notes are collected here.
   - Figure out how to best aggregate common issues into single parent issues for tracking and completion. [example](https://github.com/revel/revel/search?q=gdb&type=Issues&utf8=%E2%9C%93)
   - RFC format and workflow
   - Documenting workflow (i.e. in GH wiki)
+  - Discuss options on how to best guide users on deploying to different infrastructures (local, nginx, GAE, etc)
