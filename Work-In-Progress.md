@@ -4,3 +4,8 @@
 
 - [ ] `modules/csrf` needs a README.md (@anonx: a bit more than just readme, right? [#788](https://github.com/revel/revel/issues/788))
 - [ ] Move `Session` into its own package
+
+## Aggregates
+
+- [Debugging](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-debugging%20)
+- [Authentication/Authorization](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-auth%20)
