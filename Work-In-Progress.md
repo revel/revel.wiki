@@ -7,5 +7,6 @@
 
 ## Aggregates
 
-- [Debugging](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-debugging%20)
-- [Authentication/Authorization](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-auth%20)
+- [Debugging](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-debugging)
+- [Authentication/Authorization](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-auth)
+- [Content Negotiation](https://github.com/revel/revel/issues?utf8=%E2%9C%93&q=label%3Aaggregate-content-negotiation)
