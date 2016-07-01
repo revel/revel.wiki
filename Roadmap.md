@@ -6,7 +6,7 @@ In order to reach v1.0 of Revel, we must organize and prioritize the targeted fe
 
 For Example: 
 * Let's say v0.13.x is released
-* Core team creates `v0.15` milestone, which is next-to-next version target
+* Core team creates `v0.14` milestone
 * Then core team hand picks Issues/PR's from `Backlog` milestone and assigns to `v0.14`
 * Also, Core team creates new Issues for Revel new features/enhancements assigns to `v0.14`
 
