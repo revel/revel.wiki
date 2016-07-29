@@ -10,7 +10,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Thursday, July 14th @ 9pm PST
+- Thursday, Aug 4th @ 9pm PST
 
 ### Agenda
 
@@ -26,3 +26,6 @@ Planned and past meetings and their notes are collected here.
     - https://en.wikipedia.org/wiki/Risk_Matrix
   - Discuss options on how to best guide users on deploying to different infrastructures (local, nginx, GAE, etc)
   - Discuss options for improving [Filter API](http://revel.github.io/manual/filters.html) based on [source](https://github.com/revel/revel/blob/a9a2ff45fae4330ef4116b257bcf9c82e53350c2/filterconfig.go)
+- Discuss recent commits
+  - https://github.com/revel/revel/issues/914 - next steps
+  - https://github.com/revel/revel/pull/999 - confused
