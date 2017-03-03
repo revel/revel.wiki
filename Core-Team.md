@@ -1,34 +1,46 @@
-## Proposed Roles
-
-See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment-81676605). We need to assign these out and define a workflow around them.
+## Roles
 
 1. **First Responder** - Responsible for looking at new pull requests, bug reports and responding to them.
-2. **Development Core** - Responsible for a specific branch, calling feature cut offs and creating new branches
-3. **Documentation Core** - Responsible for maintaining / updating the website in responses to releases and changes to the development.
-4. **Public Relations** - Responsible for keeping various channels (IRC, Reddit, SO, mailing list, etc) active (e.g. replying to inquiries). A bi-weekly report on various channels to update the community with new releases, bug fixes, future direction, etc would also be very useful.
-5. **Design Lead** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
+1. **Release Conductor** - Responsible for release trains on a monthly cycle.
+1. **Developer** - Responsible for a specific branch, calling feature cut offs and creating new branches
+1. **Tech Lead** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
+1. **Tech Writer** - Responsible for maintaining / updating the website in responses to releases and changes to the development.
+
+Future Roles
+---
+
+1. **Community Manager** - Responsible for keeping various channels (IRC, Reddit, SO, mailing list, etc) active (e.g. replying to inquiries). A bi-weekly report on various channels to update the community with new releases, bug fixes, future direction, etc would also be very useful.
 
 ## Active Contributors
 - Brenden ([@brendensoares](https://github.com/brendensoares))
+  - Roles: Tech Lead
   - IRC: xsism
   - Timezone: PDT / GMT-7/8
-  - Location: NV, USA
+  - Location: NV, US
 - Steve ([@notzippy](https://github.com/notzippy))
-  - Timezone: PDT
+  - Roles: First Responder
+  - Timezone: PDT / GMT-7/8
   - Location: Nanaimo, Canada
 - Pete ([@pedromorgan](https://github.com/pedromorgan))
+  - Roles: Tech Writer
   - Timezone: GMT + 0
   - Location: Wales, UK
-- Jeeva ([@jeevatkm](https://github.com/jeevatkm))
-  - Timezone: PDT / GMT-7/8
-  - Location: LA, USA
+- Shawn ([@shawncatz](https://github.com/shawncatz))
+  - Roles: Release Conductor, Developer
+  - Timezone: PDT / GMT - 7/8
+  - Location: SF, CA, US
 
 ## Active Community Members
 
+- Jeeva ([@jeevatkm](https://github.com/jeevatkm))
+  - Timezone: PDT / GMT-7/8
+  - Location: LA, US
+
 ## Legacy Contributors
+
 - Rob ([@robfig](https://github.com/robfig))
   - Timezone: EST / GMT-5
-  - Location: NY, USA
+  - Location: NY, US
 - Lander ([@landaire](https://github.com/landaire))
   - Timezone: PST / GMT-8
   - Location: WA, USA
@@ -37,10 +49,10 @@ See [@NotZippy's comment](https://github.com/revel/revel/issues/892#issuecomment
   - Location: Bishkek, KG
 - Justin ([@pushrax](https://github.com/pushrax))
   - Timezone: EST / GMT-5
-  - Location: NY, USA
+  - Location: NY, US
 - David ([@davidhunter](https://github.com/davidhunter))
   - Timezone: EST / GMT-4
   - Location: Toronto, Canada
 - Kishore ([@kishorevaishnav](https://github.com/kishorevaishnav))
   - Timezone: PST
-  - Location: OR, USA
+  - Location: OR, US
