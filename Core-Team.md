@@ -11,7 +11,7 @@ Future Roles
 
 1. **Community Manager** - Responsible for keeping various channels (IRC, Reddit, SO, mailing list, etc) active (e.g. replying to inquiries). A bi-weekly report on various channels to update the community with new releases, bug fixes, future direction, etc would also be very useful.
 
-## Active Contributors
+## Core Team
 - Brenden ([@brendensoares](https://github.com/brendensoares))
   - Roles: Tech Lead
   - IRC: xsism
@@ -29,6 +29,10 @@ Future Roles
   - Roles: Release Conductor, Developer
   - Timezone: PDT / GMT - 7/8
   - Location: SF, CA, US
+- Mario ([wariosolis](https://github.com/wariosolis))
+  - Roles: Developer
+  - Timezone: GMT-6
+  - Location: GT
 
 ## Active Community Members
 
