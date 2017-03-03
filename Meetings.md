@@ -1,5 +1,6 @@
 Planned and past meetings and their notes are collected here.
 
+- [[2017-03-02|Meetings 2017-03-02]]
 - [[2016-06-30|Meetings 2016-06-30]]
 - [[2016-06-23|Meetings 2016-06-23]]
 - [[2016-06-09|Meetings 2016-06-09]]
@@ -10,7 +11,7 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Thursday, Aug 4th @ 9pm PST
+- Thursday, Mar 9th @ 9pm PST
 
 ### Agenda
 
