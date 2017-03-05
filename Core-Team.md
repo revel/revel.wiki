@@ -1,15 +1,15 @@
 ## Roles
 
-1. **First Responder** - Responsible for looking at new pull requests, bug reports and responding to them.
-1. **Release Conductor** - Responsible for release trains on a monthly cycle.
-1. **Developer** - Responsible for a specific branch, calling feature cut offs and creating new branches
-1. **Tech Lead** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
-1. **Tech Writer** - Responsible for maintaining / updating the website in responses to releases and changes to the development.
+1. **[First Responder](First-Responder-Role)** - Responsible for looking at new pull requests, bug reports and responding to them.
+1. **[Release Conductor](Release-Conductor-Role)** - Responsible for release trains on a monthly cycle.
+1. **[Developer](Developer-Role)** - Responsible for a specific branch, calling feature cut offs and creating new branches
+1. **[Tech Lead](Tech-Lead-Role)** - Responsible for coordinating the development core, documentation core and first responders with bug fixes
+1. **[Tech Writer](Tech-Writer-Role)** - Responsible for maintaining / updating the website in responses to releases and changes to the development.
 
 Future Roles
 ---
 
-1. **Community Manager** - Responsible for keeping various channels (IRC, Reddit, SO, mailing list, etc) active (e.g. replying to inquiries). A bi-weekly report on various channels to update the community with new releases, bug fixes, future direction, etc would also be very useful.
+1. **[Community Manager](Community-Manager-Role)** - Responsible for keeping various channels (IRC, Reddit, SO, mailing list, etc) active (e.g. replying to inquiries). A bi-weekly report on various channels to update the community with new releases, bug fixes, future direction, etc would also be very useful.
 
 ## Core Team
 - Brenden ([@brendensoares](https://github.com/brendensoares))
