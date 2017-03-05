@@ -22,4 +22,4 @@ When you push you must specify the **origin** without it the push will attempt t
 
 ```git push origin```
 
-Once your changes are completed and pushed to your remote github repository you can create a pull request and target the **develop** branch
+Once your changes are completed and pushed to your remote github repository you can create a pull request and target the **develop** branch. Reference the issue your PR is for (by adding the hash number like #45)
