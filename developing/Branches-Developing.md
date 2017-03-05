@@ -1,9 +1,14 @@
 # Branch 
 
-In the revel project there will only be the following branches
-- [Master](master)
-- develop
-- Release
+In the revel project there should only be the following branches
+
+Long term branches
+- [Master](#master)      
+- [Develop](#develop)    
+
+Short term branches
+- [Release](#release)    
+- [Hotfix](#hotfix)
 
 ### Master
 The **Master** branch is a long term branch containing the latest version
