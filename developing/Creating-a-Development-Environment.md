@@ -8,17 +8,17 @@ All development work is performed in your own Github repository, commits, merges
 
 - Now setup a remote that points to the main repository, and fetch into your repository
 
-```git remote add revelremote git@github.com:revel/revel.git && git fetch```
+```git remote add main git@github.com:revel/revel.git && git fetch```
 
 - Create a working branch based on the remote, all new development will start on the **develop** branch and be merged back into the **develop** branch. 
 
-```git checkout -b update_documentation revelremote/develop```
+```git checkout -b update_documentation main/develop```
 
-Now your current repository has a branch called **update_documentation** and the upstream is tracking **revelremote/develop**
+Now your current repository has a branch called **update_documentation** and the upstream is tracking **main/develop**
 
-Commands like `git pull` will merge changes from **revelremote/develop** into your branch. 
+Commands like `git pull` will merge changes from **main/develop** into your branch. 
 
-When you push you must specify the **origin** without it the push will attempt to push your changes back into the **revelremote/develop**
+When you push you must specify the **origin** without it the push will attempt to push your changes back into the **main/develop**
 
 ```git push origin```
 
