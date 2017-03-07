@@ -23,3 +23,6 @@ When you push you must specify the **origin** without it the push will attempt t
 ```git push origin```
 
 Once your changes are completed and pushed to your remote github repository you can create a pull request and target the **develop** branch. Reference the issue your PR is for (by adding the hash number like #45)
+
+#### Credits
+This methodology is not new, it is based on the Vincent Driessen well written page [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/) the only things I have modified is making use of GitHub's pull requests features as a means to order what gets placed inside the **[develop branch](Branches-Developing#Develop)**.
