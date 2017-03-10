@@ -12,13 +12,10 @@ Planned and past meetings and their notes are collected here.
 ## Next Meeting
 
 ### Proposed Date
-- Thursday, Mar 9th @ 9pm PST
+- Thursday, Mar 16th @ 9pm PST
 
 ### Agenda
 
-- Milestones
- - Define next 2 release trains
- - Define v1.0 feature set
 - Revel WWW
  - Documenting deployment
  - Refactoring current code
