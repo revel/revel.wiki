@@ -8,7 +8,7 @@ All development work is performed in your own Github repository, commits, merges
 
 - Now setup a remote that points to the main repository, and fetch into your repository
 
-```git remote add main git@github.com:revel/revel.git && git fetch```
+```git remote add main git@github.com:revel/revel.git && git fetch main```
 
 - Create a working branch based on the remote, all new development will start on the **develop** branch and be merged back into the **develop** branch. 
 
