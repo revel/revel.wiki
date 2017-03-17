@@ -13,49 +13,49 @@ Future Roles
 
 ## Core Team
 - Brenden ([@brendensoares](https://github.com/brendensoares))
- - Roles: Tech Lead
- - IRC: xsism
- - Timezone: PDT / GMT-7/8
- - Location: NV, US
+  - Roles: Tech Lead
+  - IRC: xsism
+  - Timezone: PDT / GMT-7/8
+  - Location: NV, US
 - Steve ([@notzippy](https://github.com/notzippy))
- - Roles: First Responder
- - Timezone: PDT / GMT-7/8
- - Location: Nanaimo, Canada
+  - Roles: First Responder
+  - Timezone: PDT / GMT-7/8
+  - Location: Nanaimo, Canada
 - Pete ([@pedromorgan](https://github.com/pedromorgan))
- - Roles: Tech Writer
- - Timezone: GMT + 0
- - Location: Wales, UK
+  - Roles: Tech Writer
+  - Timezone: GMT + 0
+  - Location: Wales, UK
 - Shawn ([@shawncatz](https://github.com/shawncatz))
- - Roles: Release Conductor, Developer
- - Timezone: PDT / GMT - 7/8
- - Location: SF, CA, US
+  - Roles: Release Conductor, Developer
+  - Timezone: PDT / GMT - 7/8
+  - Location: SF, CA, US
 
 ## Active Community Members
 
 - Mario ([wariosolis](https://github.com/wariosolis))
- - Timezone: GMT-6
- - Location: GT
+  - Timezone: GMT-6
+  - Location: GT
 - Jeeva ([@jeevatkm](https://github.com/jeevatkm))
- - Timezone: PDT / GMT-7/8
- - Location: LA, US
+  - Timezone: PDT / GMT-7/8
+  - Location: LA, US
 
 ## Legacy Contributors
 
 - Rob ([@robfig](https://github.com/robfig))
- - Timezone: EST / GMT-5
- - Location: NY, US
+  - Timezone: EST / GMT-5
+  - Location: NY, US
 - Lander ([@landaire](https://github.com/landaire))
- - Timezone: PST / GMT-8
- - Location: WA, USA
+  - Timezone: PST / GMT-8
+  - Location: WA, USA
 - Alex ([@anonx](https://github.com/anonx))
- - Timezone: GMT+6
- - Location: Bishkek, KG
+  - Timezone: GMT+6
+  - Location: Bishkek, KG
 - Justin ([@pushrax](https://github.com/pushrax))
- - Timezone: EST / GMT-5
- - Location: NY, US
+  - Timezone: EST / GMT-5
+  - Location: NY, US
 - David ([@davidhunter](https://github.com/davidhunter))
- - Timezone: EST / GMT-4
- - Location: Toronto, Canada
+  - Timezone: EST / GMT-4
+  - Location: Toronto, Canada
 - Kishore ([@kishorevaishnav](https://github.com/kishorevaishnav))
- - Timezone: PST
- - Location: OR, US
+  - Timezone: PST
+  - Location: OR, US
