@@ -131,6 +131,6 @@ Other Server Engine interfaces
 ```
 
 Suggestions / ideas
-- [] Remove `Request`, `Response` from the stacks, Just have the `Controller` initialized with these objects and set them when controller is initialized.
-- [] Modify stack table to accept more parameters like setting a maximum number of stored instances of an object.
-- [] Add GetCookie to the `Request` object
+- [ ] Remove `Request`, `Response` from the stacks, Just have the `Controller` initialized with these objects and set them when controller is initialized.
+- [ ] Modify stack table to accept more parameters like setting a maximum number of stored instances of an object.
+- [ ] Add GetCookie to the `Request` object
