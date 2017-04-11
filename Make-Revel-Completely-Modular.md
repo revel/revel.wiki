@@ -134,3 +134,4 @@ Suggestions / ideas
 - [ ] Remove `Request`, `Response` from the stacks, Just have the `Controller` initialized with these objects and set them when controller is initialized.
 - [ ] Modify stack table to accept more parameters like setting a maximum number of stored instances of an object.
 - [ ] Add GetCookie to the `Request` object
+- [ ] Maybe Remove the http "cookie" from the request, modify getParam getForm getCookie, and consolidate into a single param call
