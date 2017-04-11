@@ -20,3 +20,7 @@ Planned and past meetings and their notes are collected here.
 ### Agenda
 
 - Discuss release cadence / iteration length and dates
+- API use cases:
+  - auto parse JSON into `map[string]interface{}` action argument
+  - fix [missing manual link](https://godoc.org/github.com/revel/revel#MergedConfig) on [db page](http://revel.github.io/manual/database.html)
+  - finalize transition from intercepts to [controller before/after hooks](https://github.com/revel/revel/issues/420)
