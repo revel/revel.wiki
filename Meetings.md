@@ -33,3 +33,4 @@ Planned and past meetings and their notes are collected here.
 - discuss official ORM
   - https://github.com/Masterminds/squirrel
   - `models` folder in `app` folder
+  - can we support read replicas in an abstract way? a read DB config and write db config?
