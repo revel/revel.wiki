@@ -21,6 +21,6 @@ Planned and past meetings and their notes are collected here.
 
 - Discuss release cadence / iteration length and dates
 - API use cases:
-  - auto parse JSON into `map[string]interface{}` action argument (#97)[https://github.com/revel/revel/issues/97]
+  - auto parse JSON into `map[string]interface{}` action argument (#97)[https://github.com/revel/revel/issues/97] (#488)[https://github.com/revel/revel/issues/488]
   - fix [missing manual link](https://godoc.org/github.com/revel/revel#MergedConfig) on [db page](http://revel.github.io/manual/database.html)
   - finalize transition from intercepts to [controller before/after hooks](https://github.com/revel/revel/issues/420)
