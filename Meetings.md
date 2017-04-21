@@ -1,5 +1,6 @@
 Planned and past meetings and their notes are collected here.
 
+- [[2017-04-20|Meetings-2017-04-20]]
 - [[2017-04-06|Meetings-2017-04-06]]
 - [[2017-03-23|Meetings 2017-03-23]]
 - [[2017-03-16|Meetings 2017-03-16]]
