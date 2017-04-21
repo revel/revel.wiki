@@ -19,7 +19,6 @@ Planned and past meetings and their notes are collected here.
 
 ### Agenda
 
-- Discuss release cadence / iteration length and dates
 - API use cases:
   - auto API docs https://github.com/betacraft/yaag
   - auto parse JSON into `map[string]interface{}` action argument
