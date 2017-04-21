@@ -3,7 +3,7 @@
 - [[Roadmap]]
 - [Developing And Branching](Branches-Developing)
 - [Core Team](Core-Team)
-- [[Core Team Workflow]]
+- [Core Team Workflow](Revel-Workflow)
 - [[Meetings]]
 
 **Resources**
