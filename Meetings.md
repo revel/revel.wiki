@@ -45,10 +45,12 @@ Planned and past meetings and their notes are collected here.
 Failures:
 UserTest.TestISignUpWithNewEmail
 Status: (expected) 200 != 409  testrunner.go#113
-```
-could be:
-```
+
+TO:
+
 Failures:
 UserTest.TestISignUpWithNewEmail
   Expected response status to be 200, got 409 at CORRECT_FILE.go#ACTUAL_LINE
 ```
+
+  - extract `testing` into its own repo since Revel doesn't depend on it?
