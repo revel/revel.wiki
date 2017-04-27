@@ -35,3 +35,5 @@ Planned and past meetings and their notes are collected here.
   - https://github.com/Masterminds/squirrel
   - `models` folder in `app` folder
   - can we support read replicas in an abstract way? a read DB config and write db config?
+  - what about DDD concepts and add either a `domain` folder or `services` folder
+- revel CLI v2 https://github.com/revel/cmd/issues/81
