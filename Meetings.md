@@ -24,6 +24,7 @@ Planned and past meetings and their notes are collected here.
   - auto API docs https://github.com/betacraft/yaag
   - auto parse JSON into `map[string]interface{}` action argument
     - [#97](https://github.com/revel/revel/issues/97)
+    - [#110](https://github.com/revel/revel/issues/110)
     - [#488](https://github.com/revel/revel/issues/488)
 - fix [missing manual link](https://godoc.org/github.com/revel/revel#MergedConfig) on [db page](http://revel.github.io/manual/database.html)
 - finalize transition from intercepts to [controller before/after hooks](https://github.com/revel/revel/issues/420)
