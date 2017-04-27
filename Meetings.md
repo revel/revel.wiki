@@ -37,4 +37,18 @@ Planned and past meetings and their notes are collected here.
   - can we support read replicas in an abstract way? a read DB config and write db config?
   - what about DDD concepts and add either a `domain` folder or `services` folder
 - revel CLI v2 https://github.com/revel/cmd/issues/81
-- test suite code coverage, possibly via server engine?
+- testing
+  - test suite code coverage, possibly via server engine?
+  - color `revel test` results green/red
+  - clean up failure text to be more readable:
+```
+Failures:
+UserTest.TestISignUpWithNewEmail
+Status: (expected) 200 != 409  testrunner.go#113
+```
+could be:
+```
+Failures:
+UserTest.TestISignUpWithNewEmail
+  Expected response status to be 200, got 409 at CORRECT_FILE.go#ACTUAL_LINE
+```
