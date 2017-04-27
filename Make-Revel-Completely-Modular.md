@@ -52,7 +52,7 @@ func init() {
 ```
 The engine for the template will return a `Template` instance, the `Template` instance is used to `Render` the template to an io.Writer
 
-# Server Engine (Server-engine.go)
+# Server Engine Abstraction Layer (Server-engine.go)
 ```
 type ServerEngine interface {
     // Initialize the server (non blocking)
@@ -87,30 +87,29 @@ Revel initialize the server engine through the `Init` function, this is called b
 
 Other Server Engine interfaces
 ```
+    // Callback ServerRequest type
     ServerRequest interface {
-        GetQuery() url.Values
-        GetForm() (url.Values, error)
-        GetMultipartForm(maxsize int64) (ServerMultipartForm, error)
-        GetHeader() ServerHeader
         GetRaw() interface{}
-        GetMethod() string
-        GetPath() string
-        GetRequestURI() string
-        GetRemoteAddr() string
-        GetHost() string
+        Get(theType int) (interface{}, error)
+        Set(theType int, theValue interface{}) bool
     }
+    // Callback ServerResponse type
     ServerResponse interface {
-        GetWriter() io.Writer
-        SetWriter(io.Writer)
-        Header() ServerHeader
         GetRaw() interface{}
-        WriteStream(name string,contentlen int64, modtime time.Time, reader io.Reader) error
+        Get(theType int) (interface{}, error)
+        Set(theType int, theValue interface{}) bool
     }
-    ServerMultipartForm interface {
-        GetFile() map[string][]*multipart.FileHeader
-        GetValue() url.Values
-        RemoveAll() error
+    // Callback WebSocket type
+    ServerWebSocket interface {
+        MessageSendJson(v interface{}) error
+        MessageReceiveJson(v interface{}) error
     }
+)
+```
+
+Additional interfaces that may be implemented by the engine
+```
+    // Expected response for HTTP_SERVER_HEADER type (if implemented)
     ServerHeader interface {
         SetCookie(cookie string)
         GetCookie(key string) (value ServerCookie, err error)
@@ -120,18 +119,27 @@ Other Server Engine interfaces
         Get(key string) (value string)
         SetStatus(statusCode int)
     }
+
+    // Expected response for FROM_HTTP_COOKIE type (if implemented)
     ServerCookie interface {
         GetValue() string
     }
-    ServerWebSocket interface {
-        MessageSendJson(v interface{}) error
-        MessageReceiveJson(v interface{}) error
+
+    // Expected response for HTTP_MULTIPART_FORM
+    ServerMultipartForm interface {
+        GetFile() map[string][]*multipart.FileHeader
+        GetValue() url.Values
+        RemoveAll() error
     }
-)
+    StreamWriter interface {
+        WriteStream(name string,contentlen int64, modtime time.Time, reader io.Reader) error
+    }
+
 ```
 
+
 Suggestions / ideas
-- [ ] Remove `Request`, `Response` from the stacks, Just have the `Controller` initialized with these objects and set them when controller is initialized.
-- [ ] Modify stack table to accept more parameters like setting a maximum number of stored instances of an object.
-- [ ] Add GetCookie to the `Request` object
-- [ ] Remove the http "cookie" from the request, modify getParam getForm getCookie, and consolidate into a single param call
+- [x] Remove `Request`, `Response` from the stacks, Just have the `Controller` initialized with these objects and set them when controller is initialized.
+- [x] Modify stack table to accept more parameters like setting a maximum number of stored instances of an object.
+- [X] Add GetCookie to the `Request` object
+- [X] Remove the http "cookie" from the request, modify getParam getForm getCookie, and consolidate into a single param call
