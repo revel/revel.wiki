@@ -85,3 +85,6 @@ Finally:
  - Merge to `master`
  - Tag patch version
  - Delete patch branch
+
+### Website Releases
+We use feature branches and PRs to merge into `master`. There is no `develop` branch. Updating the website repo during a release is a manual process done to update latest release version and date. @shawncatz will write a dedicated script step in the `meta` repo to automate this soon.
