@@ -2,16 +2,32 @@
 
 In order to reach v1.0 of Revel, we must organize and prioritize the targeted features.
 
-**Revel Roadmap** will be managed from backlog milestone. 
-The approach is "On each version iteration milestone gets created and Issues/PR's 
-will be hand picked from 
-[backlog milestone](https://github.com/revel/revel/issues?q=is%3Aopen+-label%3Asupport+milestone%3ABacklog) 
-milestone. After this the Core team works towards the version goal."
+## Unimplemented Features for 1.0
+Assessment date 2018-01-15
+- Main (revel/revel)
+    - Modular Session management 
+    - Add context to template, controller
+- Dependency management (revel/cmd)
+    - Removal of Revel/revel dependency in revel/cmd
+    - Update revel/cmd to make use of skeletons that are in checked out code (not in revel/cmd)
+    - Solidify parsing of source files, and use templates
+    defined in revel/revel/src/template to generate main.go file and routes.go
+- Resolve bugs / security issues as found
+- Document code better
+    - Add comments to all function body
+    - Move documentation back into source tree
+    - Update documentation builder to read from source tree (or switch to hugo)
 
-For Example: 
-* Let's say v0.13.x is released
-* Core team creates `v0.14` milestone
-* Then core team hand picks Issues/PR's from `Backlog` milestone and assigns to `v0.14`
-* Also, Core team creates new Issues for Revel new features/enhancements assigns to `v0.14`
-
+### Completed Tasks
+- Pluggable Server Engine
+    - Added Fast Http
+- Pluggable Template Engine
+    - Added ace templates
+    - Added pongo templates 
+- New Logger
+    - Added JSON output option
+    - Added context logging to the controller
+- Object Relational Management 
+    - Added GORP module
+    - Added GORM module
 
