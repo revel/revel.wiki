@@ -17,6 +17,28 @@ Assessment date 2018-01-15
     - Add comments to all function body
     - Move documentation back into source tree
     - Update documentation builder to read from source tree (or switch to hugo)
+    - revelframework.org up and running with Revel
+    - Enhanced Getting Started Guide (more photos, maybe video series)
+    - deployment strategies
+        - ssh > git pull > revel run
+        - build local > ssh upload
+        - CI automated
+        - heroku, GAE, AWS, docker
+- Update our Web Framework Benchmarks
+    - add fast http implementation on top of go http
+- remove legacy interceptors and improve docs on new auto interceptors
+- graceful restarts
+    - current PR requires go 1.8 but ubuntu 16 comes with v1.6, can we come up with a work around?
+    - should enable zero downtime upgrades with no initial build lag
+- single binary builds that auto expand on app start
+- more modules
+    - proxy
+    - blog
+    - viral leaderboard
+    - affiliate marketing
+    - admin tool
+    - auto deploy from source control
+
 
 ### Completed Tasks
 - Pluggable Server Engine
