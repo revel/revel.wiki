@@ -43,37 +43,63 @@ Finally:
 
 ### Major/Minor Releases
 
-1. Setup environment for `develop` for release
-  - go get github.com/notzippy/repo-tool
-  - mkdir ~/somewhere/working
-  - cd ~/somewhere/working
-  - repo-tool init -b develop -u git@github.com:revel/meta.git
-  - export GOPATH=$PWD:$GOPATH
-  - go test -v github.com/revel/revel
-  - go build -o ./revel github.com/revel/cmd/revel
-2. Test `develop` branch in repo {`revel`, `cmd`, `config`, `modules`, `cron`}
-  - `./revel test github.com/revel/examples/booking`
-  - Update release build date in `revel/version.go`
-  - Manually test Samples and unit tests
-  - Update `README.md` necessary thing for current release
-  - Push `develop` branch and Confirm Travis CI build pass
-3. Merge and Create Release tag
-  - Merge them to respective `master` branch in order (important)
-    - { `cron`, `modules`, `config`, `cmd`, `revel` }
-  - Tag `master` branch according to [Semantic Versioning](http://semver.org)
-    - Repo's {`revel`, `cmd`, `config`, `modules`, `cron`, `samples`, `heroku-buildpack-go-revel`}
-  - Add Release notes to `revel/revel` repo, please refer [previous release notes](https://github.com/revel/revel/releases/tag/v0.13.0) for guidance 
-    - Cover instructions to transition any breaking changes
-4. Update Revel Website `revel.github.io`
-  - Update `_data/version.yaml` for release
-  - Manual matches new release changes 
-  - Finally merge `develop` branch into master
-  - Tag `master` branch according to [Semantic Versioning](http://semver.org)
-5. Announce Release
-  - Reddit /r/golang
-  - Golang-nuts mailing list
-  - Revel mailing list
-  - Revel IRC (freenode#revel)
+These scripts are maintained in [revel/meta](https://github.com/revel/meta) in the /release folder
+
+#### ./configure.sh  \<version\> \<min golang version\>
+
+* creates configuration file
+Example ./configure.sh v0.18.0 go1.8
+
+
+#### ./prepare.sh
+
+* checkout everything into a tmp working directory
+* ensure that develop is up to date with master (git merge master)
+* create the release branch from develop
+* update the `revel/revel` changelog, readme, and version.go
+* update the `revel/revel.github.io` version
+
+#### edit
+
+* make updates to the repos
+* this is our chance to make any final changes before it goes to master
+* manually tweak the changelog
+* add any README updates
+
+#### ./test.sh
+
+* execute `go test` on `revel`, `cmd/revel`, `config`, `cron`
+* execute `revel test` on `examples/booking` and `examples/chat`
+* verify that everything passed (the script will fail if any exit non-zero)
+    
+#### ./changelog.sh > changes.md
+
+* Echo commit messages to the changes.md
+
+#### ./release.sh \<next version\>
+
+* commit changes on `revel/revel`, `revel/revel.github.io`
+* create release tag (on all repos)
+* (?) add changelog notes to releases page (not sure if I can do this automatically)
+* merge release branch to master
+* merge master branch to develop
+* update version in develop to next version
+    * release: v0.15.0
+    * next version: v0.16.0-dev
+* commit new version to develop
+
+
+#### ./push.sh
+
+* push all of the commits, branches, tags
+* makes the release LIVE
+   
+#### ./godeps.sh
+Requires GDM to be installed (go get github.com/sparrc/gdm)
+
+* Creates a GDM file list of dependencies 
+* Do a commit of the meta repo and push the results to the server   
+   
 
 ### Patch Releases
 1. Confirm submitted issue/pull request is truly a critical issue
