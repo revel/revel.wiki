@@ -7,11 +7,11 @@ Assessment date 2018-01-15
 - Main (revel/revel)
     - Modular Session management 
     - Add context to template, controller
-- Dependency management (revel/cmd)
-    - Removal of Revel/revel dependency in revel/cmd
-    - Update revel/cmd to make use of skeletons that are in checked out code (not in revel/cmd)
-    - Solidify parsing of source files, and use templates
-    defined in revel/revel/src/template to generate main.go file and routes.go
+- ~~Dependency management (revel/cmd)~~
+    - ~~Removal of Revel/revel dependency in revel/cmd~~
+    - ~~Update revel/cmd to make use of skeletons that are in checked out code (not in revel/cmd)~~
+    - ~~Solidify parsing of source files, and use templates
+    defined in revel/revel/src/template to generate main.go file and routes.go~~
 - Resolve bugs / security issues as found
 - Document code better
     - Add comments to all function body
@@ -25,11 +25,11 @@ Assessment date 2018-01-15
         - CI automated
         - heroku, GAE, AWS, docker
 - Update our Web Framework Benchmarks
-    - add fast http implementation on top of go http
+    - ~~add fast http implementation on top of go http~~
 - remove legacy interceptors and improve docs on new auto interceptors
-- graceful restarts
-    - current PR requires go 1.8 but ubuntu 16 comes with v1.6, can we come up with a work around?
-    - should enable zero downtime upgrades with no initial build lag
+- ~~graceful restarts~~
+    - ~~current PR requires go 1.8 but ubuntu 16 comes with v1.6, can we come up with a work around?~~
+    - ~~should enable zero downtime upgrades with no initial build lag~~
 - single binary builds that auto expand on app start
 - more modules
     - proxy
