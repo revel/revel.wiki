@@ -1,15 +1,9 @@
 ## Revel Workflow
 
-We use GH Issues primarily for reporting & fixing bugs and discussing 
-& implementing features. Releases are put together using 
-[waffle](http://waffle.io/revel/revel)
+Here's the overall process followed in order to maintain the Revel project.
 
-### Development
-- [Branching and developing](Branches-Developing)
-
-### Github Labels
-- Github [Status Labels](StatusLabels-developing) 
-- Github [Topic Labels](TopicsLabels-developing) 
+- [Branching and Developing](Branches-Developing)
+- Github [Workflow Labels](Workflow Labels)
 
 ### Reviewing Pull Requests
 
@@ -29,7 +23,7 @@ ensure the problem you are attempting to solve is working as expected.
 A new unit test is always welcome
 ```
 
-Always show gratitude for their effort~
+Always show gratitude for their effort
 ```
 Thank you!
 ```
