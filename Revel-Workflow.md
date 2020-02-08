@@ -3,7 +3,7 @@
 Here's the overall process followed in order to maintain the Revel project.
 
 - [Branching and Developing](Branches-Developing)
-- Github [Workflow Labels](Workflow Labels)
+- Github [Workflow Labels](Workflow-Labels)
 
 ### Reviewing Pull Requests
 
