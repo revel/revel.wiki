@@ -1,6 +1,6 @@
-# Development Workflow Labels
+# Workflow Labels
 
-This is the process we use to maintain Revel so that contributors and core team members can understand how we can work together more effectively.
+These are the GitHub labels used to enable the process we use to maintain Revel so that contributors and core team members can understand how we can work together more effectively.
 
 
 ## 1) Identify Issue Type
