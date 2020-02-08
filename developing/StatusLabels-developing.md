@@ -25,7 +25,7 @@ Issues and Pull Requests are labeled by [waffle.io](https://waffle.io/revel/reve
 - Type Enhancement: New enhancement of existing feature
 - Type Feature: New feature 
 
-## Contributer Tags 
+## Contributor Tags 
 #### Tags for general usage  
 - Contributor Ready: Issue ready for a PR, assigned when **Status Accepted**
 - Discuss : Items up for discussion
