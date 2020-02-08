@@ -79,8 +79,6 @@ We want to ensure that issues are carried to completion and these labels will ma
 
 ### Blocked Status
 
-- Needs Testing: Item needs more testing
-- See RFC: Does not match RFC
 - Waiting For Reply: Question raised, need reply
 
 ### Terminal Status
