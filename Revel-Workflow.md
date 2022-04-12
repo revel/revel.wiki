@@ -58,10 +58,14 @@ This script will:
 * update the `revel/revel` `README.md`, and `version.go`
 * update the `revel/revel.github.io` version
 
+#### ./changelog.sh > changes.md
+
+* Echo commit messages to the changes.md
+* manually tweak the changelogs; used for GitHub Release notes
+
 #### Manual Edits
 
 * make any final changes before it goes to `master`
-* manually tweak the changelogs in relevant repos
 * add any `README` updates
 
 #### ./test.sh
@@ -69,10 +73,6 @@ This script will:
 * execute `go test` on `revel`, `cmd/revel`, `config`, `cron`
 * execute `revel test` on `examples/booking` and `examples/chat`
 * verify that everything passed (the script will fail if any exit non-zero)
-    
-#### ./changelog.sh > changes.md
-
-* Echo commit messages to the changes.md
 
 #### ./release.sh \<next version\>
 
