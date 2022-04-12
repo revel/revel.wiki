@@ -37,28 +37,32 @@ Finally:
 
 ### Major/Minor Releases
 
-These scripts are maintained in [revel/meta](https://github.com/revel/meta) in the /release folder
+Automated scripts are maintained in [revel/meta](https://github.com/revel/meta) in the `/release` folder which contains further documentation. The following is heavily based on that documentation.
 
 #### ./configure.sh  \<version\> \<min golang version\>
 
-* creates configuration file
-Example ./configure.sh v0.18.0 go1.8
+This script will:
+
+* create configuration file
+
+Example `./configure.sh v0.18.0 go1.8`
 
 
 #### ./prepare.sh
 
-* checkout everything into a tmp working directory
-* ensure that develop is up to date with master (git merge master)
-* create the release branch from develop
-* update the `revel/revel` changelog, readme, and version.go
+This script will:
+
+* checkout all necessary code into `/tmp/release`
+* ensure that `develop` is up to date with `master` (`git merge master`)
+* create the `release/vx.x.x` branch from `develop`
+* update the `revel/revel` `README.md`, and `version.go`
 * update the `revel/revel.github.io` version
 
-#### edit
+#### Manual Edits
 
-* make updates to the repos
-* this is our chance to make any final changes before it goes to master
-* manually tweak the changelog
-* add any README updates
+* make any final changes before it goes to `master`
+* manually tweak the changelogs in relevant repos
+* add any `README` updates
 
 #### ./test.sh
 
@@ -74,7 +78,7 @@ Example ./configure.sh v0.18.0 go1.8
 
 * commit changes on `revel/revel`, `revel/revel.github.io`
 * create release tag (on all repos)
-* (?) add changelog notes to releases page (not sure if I can do this automatically)
+* (TODO) add changelog notes to releases page (can we automate?)
 * merge release branch to master
 * merge master branch to develop
 * update version in develop to next version
@@ -88,14 +92,10 @@ Example ./configure.sh v0.18.0 go1.8
 * push all of the commits, branches, tags
 * makes the release LIVE
    
-#### ./godeps.sh
-Requires GDM to be installed (go get github.com/sparrc/gdm)
-
-* Creates a GDM file list of dependencies 
-* Do a commit of the meta repo and push the results to the server   
    
 
 ### Patch Releases
+
 1. Confirm submitted issue/pull request is truly a critical issue
 2. Create patch branch for next patch version e.g. `patch-0.9.1`
 3. Commit one or more fixes for the patch release
@@ -107,4 +107,5 @@ Requires GDM to be installed (go get github.com/sparrc/gdm)
  - Delete patch branch
 
 ### Website Releases
+
 We use feature branches and PRs to merge into `master`. There is no `develop` branch. Updating the website repo during a release is a manual process done to update latest release version and date. @shawncatz will write a dedicated script step in the `meta` repo to automate this soon.
