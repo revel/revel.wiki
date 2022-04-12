@@ -21,7 +21,7 @@ issues found in the **[Release](release)** or **[Hotfix](hotfix)**
  
 ### Release
 The **[Release](#release)** branch is a short term branch
- It has a naming convention like **release_1.0.0**.
+ It has a naming convention like **release/1.0.0**.
  They are only used to test the final
  product before merging into the master branch
 The **[Release Conductor](Release-Conductor-Role)** creates a new release
@@ -45,7 +45,7 @@ the **[Master](#master)** branch, they are the only branch created from the mast
 
 The workflow for a hotfix would be
 - **[Tech Lead](Tech-Lead-Role)** 
-  - creates a new **[Hotfix](#hotfix)** branch from master format **hotfix_<current_release>_1**
+  - creates a new **[Hotfix](#hotfix)** branch from master format **hotfix/<current_release>_1**
 - **[Developer](Developer-Role)**
   - makes this branch the "upstream" for his repository.
   - creates a unit test that reproduces the issue, fixes the issue, and pushes the changes to his forked repository
